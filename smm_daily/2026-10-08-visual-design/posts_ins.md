@@ -41,6 +41,10 @@ for one product category, already published on RedNote, and it shows the same ba
 | ◻︎ | **V15** What makes a gateway feel heavenly? | `media-theme-wallpaper-poster` | — | `celestial-south-heavenly-gate-ig-4x5.jpg` | 📦 Batch | Added 2026-10-11; after V14, not platform-scheduled |
 | ◻︎ | **V16** Through the gate. Into the celestial court. | `media-theme-wallpaper-poster` | — | `celestial-jade-emperor-palace-ig-4x5.jpg` | 📦 Batch | Added 2026-10-11; after V14, not platform-scheduled |
 | ◻︎ | **V21** One era, a whole visual world | Third-party illustration reference | 干姜LOST&FOUND | [9-image set](../../social_media_virals/2026-11-26/rednote-6b052a59000000001c031ac4/README.md) | 📦 Batch | Added after existing queue; not scheduled/published; retain source attribution |
+| ◻︎ | **V22** The sky forgot to stay still | Landscape video reference | — | [18.23s video](../../social_media_virals/2026-11-30/finland-aurora.mp4) | 📦 Batch visual production | After V21; date unassigned; not scheduled/published |
+| ◻︎ | **V23** A snow road into a golden sky | Landscape video reference | — | [19.37s video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) | 📦 Batch visual production | After V22; date unassigned; not scheduled/published |
+| ◻︎ | **V24** Seven seconds of light breaking through | Landscape video reference | — | [7.17s video](../../social_media_virals/2026-11-30/sunset-view.mp4) | 📦 Batch visual production | After V23; date unassigned; not scheduled/published |
+| ◻︎ | **V25** One landmark. An ocean of clouds. | Landscape video reference | — | [15.13s video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) | 📦 Batch visual production | After V24; date unassigned; not scheduled/published |
 
 **Original suggested order (existing schedule takes precedence):** V3 → V2 → V11 → V12 → V4 → V13 → V1 → V8 → V14 → V6 → V10 → V9 → V7 → V5.
 This differs from RedNote on purpose: English-text and fashion carousels go first, and
@@ -434,3 +438,64 @@ Visual inspiration by 干姜LOST&FOUND on Rednote. These reference images are no
 We help turn a creative direction into a batch of visuals, exploring styling, palettes and scenes around an agreed look. Visit https://curify-ai.com
 
 #VisualDesign #JazzAgeStyle #FashionIllustration #VisualStorytelling
+
+
+## 2026-11-30 · Landscape video batch
+
+Sequence: V21 → V22 → V23 → V24 → V25. These captions accompany locally supplied reference clips. Original creators and source URLs were not supplied. Finland, Norway and Brazil are filename labels, not verified locations; capture/generation methods are unknown. Do not describe these as Curify productions or verified documentary footage.
+
+### V22 · The sky forgot to stay still
+
+[Local video](../../social_media_virals/2026-11-30/finland-aurora.mp4) · 18.23s · 720 × 1280 · portrait; retain original audio.
+
+**Caption:**
+
+A tiny silhouette. A sky full of green light. Sometimes scale tells the whole story.
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+### V23 · A snow road into a golden sky
+
+[Local video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) · 19.37s · 576 × 1024 · portrait; retain original audio.
+
+**Caption:**
+
+A quiet snow road beneath a sky that looks like flowing gold. Which detail catches you first: the light, the snow, or the sense of scale?
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+### V24 · Seven seconds of light breaking through
+
+[Local video](../../social_media_virals/2026-11-30/sunset-view.mp4) · 7.17s · 480 × 852 · portrait; retain original audio.
+
+**Caption:**
+
+Dark clouds, warm light, one opening in the sky. A whole mood in seven seconds.
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+### V25 · One landmark. An ocean of clouds.
+
+[Local video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) · 15.13s · 720 × 1280 · portrait; retain original audio.
+
+**Caption:**
+
+One still silhouette above a moving sea of clouds. A small focal point can make a landscape feel enormous.
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify

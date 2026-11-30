@@ -1,5 +1,17 @@
 # Commercial studios · AI editorial directions · 2026-10-08
 
+## Publication sequence · video additions · 2026-11-30
+
+Follows V21 in the existing queue. All four are queued, not scheduled or published.
+
+| Post | Asset | Facebook status | Scheduled date / time |
+|---|---|---|---|
+| **V22** · The sky forgot to stay still | [18.23s video](../../social_media_virals/2026-11-30/finland-aurora.mp4) | ◻︎ Queued | Unassigned |
+| **V23** · A snow road into a golden sky | [19.37s video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) | ◻︎ Queued | Unassigned |
+| **V24** · Seven seconds of light breaking through | [7.17s video](../../social_media_virals/2026-11-30/sunset-view.mp4) | ◻︎ Queued | Unassigned |
+| **V25** · One landmark. An ocean of clouds. | [15.13s video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) | ◻︎ Queued | Unassigned |
+
+
 Status: DRAFT — not published. Two independent single-image posts, for commercial photography / creative-production audiences. This is an intentional B2B exploration, not the culture account's default feed format. Sell production capacity under the studio's art direction. Reference screenshots (`references/`) are third-party moodboards for internal comparison only — never posted, not in git.
 
 Merged from `2026-09-01-retouching/2026-10-08-editorial-collection-v3/` on 2026-10-09; numbered V13/V14 to match [`posts_rednote.md`](posts_rednote.md).
@@ -158,3 +170,64 @@ Visual inspiration by 干姜LOST&FOUND on Rednote. These reference images are no
 We help turn a creative direction into a batch of visuals, exploring styling, palettes and scenes around an agreed look. Visit https://curify-ai.com
 
 #VisualDesign #JazzAgeStyle #FashionIllustration #VisualStorytelling
+
+
+## 2026-11-30 · Landscape video batch
+
+Sequence: V21 → V22 → V23 → V24 → V25. These captions accompany locally supplied reference clips. Original creators and source URLs were not supplied. Finland, Norway and Brazil are filename labels, not verified locations; capture/generation methods are unknown. Do not describe these as Curify productions or verified documentary footage.
+
+### V22 · The sky forgot to stay still
+
+[Local video](../../social_media_virals/2026-11-30/finland-aurora.mp4) · 18.23s · 720 × 1280 · portrait; retain original audio.
+
+**Caption:**
+
+A tiny silhouette. A sky full of green light. Sometimes scale tells the whole story.
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+### V23 · A snow road into a golden sky
+
+[Local video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) · 19.37s · 576 × 1024 · portrait; retain original audio.
+
+**Caption:**
+
+A quiet snow road beneath a sky that looks like flowing gold. Which detail catches you first: the light, the snow, or the sense of scale?
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+### V24 · Seven seconds of light breaking through
+
+[Local video](../../social_media_virals/2026-11-30/sunset-view.mp4) · 7.17s · 480 × 852 · portrait; retain original audio.
+
+**Caption:**
+
+Dark clouds, warm light, one opening in the sky. A whole mood in seven seconds.
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+### V25 · One landmark. An ocean of clouds.
+
+[Local video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) · 15.13s · 720 × 1280 · portrait; retain original audio.
+
+**Caption:**
+
+One still silhouette above a moving sea of clouds. A small focal point can make a landscape feel enormous.
+
+A little visual inspiration. Want to bring your own images to life, or build a consistent series for a brand or destination? Curify offers AI video and visual production in batches.
+
+Visit https://curify-ai.com
+
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify

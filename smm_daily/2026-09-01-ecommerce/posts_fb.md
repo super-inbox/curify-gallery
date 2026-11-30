@@ -6,6 +6,8 @@
 
 | Platform | Status | Post | Format | Asset | Destination / schedule | Found via / series | Comments | DMs | Samples |
 |---|---|---|---|---|---|---|---|---|---|
+| Facebook | ◻︎ Queued; not scheduled or published | **E-WINTER · C19** · Winter styling in motion | native video · 60.43s · 16:9 | [Local video](../../social_media_virals/2026-11-30/douyin-7706431521015500095/7706431521015500095.mp4) | After C18; date / time unassigned | E-commerce · apparel styling / batch visual production | | | |
+| Instagram | ◻︎ Queued; not scheduled or published | **E-WINTER · C19** · Winter styling in motion | native video · 60.43s · 16:9 | [Local video](../../social_media_virals/2026-11-30/douyin-7706431521015500095/7706431521015500095.mp4) | After C18; date / time unassigned | E-commerce · apparel styling / batch visual production | | | |
 | Facebook | ◻︎ Queued, date unassigned | **E-HOODIE · C18** · Blue hoodie in motion | native Reel · 6.9s · portrait | [Final video](../../ecommerce_ad_videos/blue-hoodie-early-winter/blue-hoodie-fast-leaf-opening-768p.mp4) | Date / time not assigned | E-commerce · AI-assisted apparel motion | | | |
 | Instagram | ◻︎ Queued, date unassigned | **E-HOODIE · C18** · Blue hoodie in motion | native Reel · 6.9s · portrait | [Final video](../../ecommerce_ad_videos/blue-hoodie-early-winter/blue-hoodie-fast-leaf-opening-768p.mp4) | Date / time not assigned | E-commerce · AI-assisted apparel motion | | | |
 | Facebook | ◻︎ Queued; not scheduled or published | **E-APPAREL-LIVE · C17** · Same top, two colors | native Reel · 20s · vertical | [Video](../../ecommerce_ad_videos/apparel-digital-human-livestream/apparel-tryon-20s-v2-curify.mp4) | Date / time not assigned | E-commerce · AI livestream demo | | | |
@@ -2047,3 +2049,23 @@ A quick turn, a handful of autumn leaves, and a closer look at the jacket. Watch
 Have a new apparel drop coming up? DM “FASHION” with a product photo and the details you want shoppers to see.
 
 #Curify #ApparelVideo #FashionEcommerce #ProductVideo
+
+
+## E-WINTER · C19 · Winter styling in motion
+
+Added 2026-11-30. Publication sequence: after C18; Facebook and Instagram queued, date/time unassigned. No platform scheduling performed.
+
+**Asset:** [Local video](../../social_media_virals/2026-11-30/douyin-7706431521015500095/7706431521015500095.mp4) · 60.43s · 1280 × 720 · original audio.
+**Source:** [山茶大人i · Douyin](https://www.douyin.com/video/7706431521015500095), “高D灰搭配加绒毛毛玛丽珍 解锁入冬保暖新篇章”. Third-party styling reference, not a Curify-produced case study. Keep the landscape composition.
+
+### Caption · Facebook / Instagram
+
+Winter styling is all about texture: soft grey tights, fluffy Mary Janes, and the little details that make a look feel warm.
+
+Styling inspiration: 山茶大人i on Douyin.
+
+Have a collection to launch? Curify helps e-commerce teams create AI outfit-change visuals and product videos in batches, across styles and scenes.
+
+Explore: https://curify-ai.com
+
+#WinterStyle #FashionVisuals #Ecommerce #AIProductVideo #Curify
