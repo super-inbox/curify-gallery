@@ -41,10 +41,10 @@ for one product category, already published on RedNote, and it shows the same ba
 | ◻︎ | **V15** What makes a gateway feel heavenly? | `media-theme-wallpaper-poster` | — | `celestial-south-heavenly-gate-ig-4x5.jpg` | 📦 Batch | Added 2026-10-11; after V14, not platform-scheduled |
 | ◻︎ | **V16** Through the gate. Into the celestial court. | `media-theme-wallpaper-poster` | — | `celestial-jade-emperor-palace-ig-4x5.jpg` | 📦 Batch | Added 2026-10-11; after V14, not platform-scheduled |
 | ◻︎ | **V21** One era, a whole visual world | Third-party illustration reference | 干姜LOST&FOUND | [9-image set](../../social_media_virals/2026-11-26/rednote-6b052a59000000001c031ac4/README.md) | 📦 Batch | Added after existing queue; not scheduled/published; retain source attribution |
-| ◻︎ | **V22** The sky forgot to stay still | Landscape video reference | — | [18.23s video](../../social_media_virals/2026-11-30/finland-aurora.mp4) | 📦 Batch visual production | After V21; date unassigned; not scheduled/published |
-| ◻︎ | **V23** A snow road into a golden sky | Landscape video reference | — | [19.37s video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) | 📦 Batch visual production | After V22; date unassigned; not scheduled/published |
-| ◻︎ | **V24** Seven seconds of light breaking through | Landscape video reference | — | [7.17s video](../../social_media_virals/2026-11-30/sunset-view.mp4) | 📦 Batch visual production | After V23; date unassigned; not scheduled/published |
-| ◻︎ | **V25** One landmark. An ocean of clouds. | Landscape video reference | — | [15.13s video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) | 📦 Batch visual production | After V24; date unassigned; not scheduled/published |
+| 🗓️ 2026-12-03 18:00 | **V22** The sky forgot to stay still | Landscape video reference | — | [18.23s video](../../social_media_virals/2026-11-30/finland-aurora.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-03 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/2IQA5T14D7A/edit) |
+| 🗓️ 2026-12-04 18:00 | **V23** A snow road into a golden sky | Landscape video reference | — | [19.37s video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-04 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/HC2q4SH-mc4/edit) |
+| 🗓️ 2026-12-05 18:00 | **V24** Seven seconds of light breaking through | Landscape video reference | — | [7.17s video](../../social_media_virals/2026-11-30/sunset-view.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-05 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/-D2L_IKKDYg/edit) |
+| 🗓️ 2026-12-06 18:00 | **V25** One landmark. An ocean of clouds. | Landscape video reference | — | [15.13s video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-06 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/GjKOVBkZlKM/edit) |
 
 **Original suggested order (existing schedule takes precedence):** V3 → V2 → V11 → V12 → V4 → V13 → V1 → V8 → V14 → V6 → V10 → V9 → V7 → V5.
 This differs from RedNote on purpose: English-text and fashion carousels go first, and
@@ -456,7 +456,7 @@ A little visual inspiration. Want to bring your own images to life, or build a c
 
 Visit https://curify-ai.com
 
-#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction
 
 ### V23 · A snow road into a golden sky
 
@@ -470,7 +470,7 @@ A little visual inspiration. Want to bring your own images to life, or build a c
 
 Visit https://curify-ai.com
 
-#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction
 
 ### V24 · Seven seconds of light breaking through
 
@@ -484,7 +484,7 @@ A little visual inspiration. Want to bring your own images to life, or build a c
 
 Visit https://curify-ai.com
 
-#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction
 
 ### V25 · One landmark. An ocean of clouds.
 
@@ -498,4 +498,4 @@ A little visual inspiration. Want to bring your own images to life, or build a c
 
 Visit https://curify-ai.com
 
-#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+#VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction
