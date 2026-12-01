@@ -32,3 +32,5 @@
 - 2026-11-26 · 天宫系列：仅 S10 三人合剪版待发；S7–S9 不发布，保留备选。
 
 - 2026-11-26 · S11「羽扇轻摇，画中人走出来了」：第三方古画动效参考，10秒竖屏；加入[英文 FB / Instagram 队列](posts_fb.md#s11-painting)和[中文小红书／快手队列](posts_rednote_kuaishou.md#s11-painting)，接 S10，未预约、未发布；CTA 为图片动起来与 visual production。视频仅本地保存。
+
+- 2026-12-01 · K1《肚肚闹情绪》：30 秒儿童 3D 科普动画。接在 S11 后加入 Facebook、Instagram、小红书和快手的本地待发布序列，日期待定。[无水印视频](../../drama_animation/tummy-feelings-30s-clean.mp4) · [英文文案](posts_fb.md#k1--tummy-feelings) · [中文文案](posts_rednote_kuaishou.md#k1--肚肚闹情绪)。

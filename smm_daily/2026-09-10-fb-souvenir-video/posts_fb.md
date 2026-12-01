@@ -18,6 +18,7 @@
 | [S9 · Heavenly Delivery](../../cultural_videos/2026-11-26-everyday-to-heaven/delivery-v1.mp4) · [Caption](#s9-heaven) | Not selected; retained as alternate | Not selected; retained as alternate | Not selected | Not selected | — · only S10 queued |
 | [S10 · Different Doors, the Same Dream](../../cultural_videos/2026-11-26-everyday-to-heaven/shared-dream-v4.mp4) · [Caption](#s10-heaven) | Scheduled · @curify_ai | Local queue; not scheduled / not published | [Scheduled · YouTube Shorts](https://youtube.com/shorts/_Fr4Gzf8jXI) | Scheduled · Douyin | 2026-11-27 18:00 Beijing time · Instagram / YouTube / Douyin |
 | [S11 · When a Painting Comes to Life](../../social_media_virals/2026-11-26/rednote-6b06d597000000002b0059e1/painting-brought-to-life-clean.mp4) · [Caption](#s11-painting) | Local queue; not scheduled / not published | Local queue; not scheduled / not published | Not assigned | Not assigned | Unassigned · after S10 |
+| [K1 · Tummy Feelings](../../drama_animation/tummy-feelings-30s-clean.mp4) · [Caption](#k1--tummy-feelings) | Local queue; not scheduled / not published | Local queue; not scheduled / not published | Not recorded | Not recorded | Unassigned · after S11 |
 | [Pearl painting · 瑞羊纳福](../../ecommerce_ad_videos/ruiyang-pearl-painting/ruiyang-pearl-painting-v3.mp4) | Not requested | Queued / unpublished | Not recorded | Not recorded | Not scheduled |
 | [S1 · Coastal Walk](../../drama_animation/coastal-walk-10s-cropped.mp4) | Not requested | Queued / draft; not scheduled / not published | Not recorded | Not recorded | Not specified |
 | [H1 · 100 Years of Fashion](../../cultural_videos/costume_tryon/2026-10-29-fashion-through-time/100-years-of-fashion-30s.mp4) | Queued / not scheduled / not published | Queued / not scheduled / not published | Not recorded | Not recorded | Not specified |
@@ -38,7 +39,6 @@
 | [Love Scene](../../drama_animation/love-scene.mp4) | Not requested | Queued / draft; not scheduled / not published | Not recorded | Not recorded | Not specified |
 | [W1 · Shanghai Wukang](../../cultural_videos/wukang/wukang-autumn-fashion-20s-watermarked.mp4) | Not requested | Queued / draft; not scheduled / not published | Not recorded | Not recorded | Not specified |
 | [Yuanmingyuan, Then and Now](../../cultural_videos/yuanmingyuan/yuanmingyuan-then-and-now-15s.mp4) | Not requested | Queued / unpublished | Not recorded | Not recorded | Not scheduled |
-| [K1 · Tummy Feelings](2026-10-12-kids-3d-knowledge-animation/assets/tummy-feelings-30s-curify.mp4) | Draft / not scheduled / not published | Draft / not scheduled / not published | Not recorded | Not recorded | Not specified |
 | [K2 · Fridge Transport Team](2026-10-12-kids-3d-knowledge-animation/assets/fridge-transport-team-30s-v2-curify.mp4) | Draft / not scheduled / not published | Draft / not scheduled / not published | Not recorded | Not recorded | Not specified |
 | Bali · Resort (superseded) | Do not publish | Do not publish | Not recorded | Do not publish | — |
 | Dubai · Desert (superseded) | Do not publish | Do not publish | Not recorded | Do not publish | — |
@@ -619,11 +619,13 @@ Make your own set with **batch fashion try-on**: **https://curify-ai.com**.
 
 ## 2026-10-12 · Original 3D knowledge animation — Facebook / Instagram drafts
 
-Two 30-second landscape samples, 1920×1080, 25 fps, with Mandarin narration and Chinese subtitles. **Draft only; not scheduled or published.** English captions below accompany the Chinese-language videos. Both clean and Curify-watermarked masters are in [the batch folder](2026-10-12-kids-3d-knowledge-animation/). The fridge film uses the corrected v2 opening: vehicles approach the camera.
+Two 30-second landscape samples, 1920×1080, 25 fps, with Mandarin narration and Chinese subtitles. See each entry for its queue status. English captions below accompany the Chinese-language videos. Both clean and Curify-watermarked masters are in [the batch folder](2026-10-12-kids-3d-knowledge-animation/). The fridge film uses the corrected v2 opening: vehicles approach the camera.
 
 ### K1 · Tummy Feelings
 
-**Upload:** [Watermarked video](2026-10-12-kids-3d-knowledge-animation/assets/tummy-feelings-30s-curify.mp4) · [Clean master](2026-10-12-kids-3d-knowledge-animation/assets/tummy-feelings-30s-clean.mp4)
+**Queue status (2026-12-01)** · Facebook / Instagram, after S11. Date unassigned.
+
+**Upload:** [30-second clean master](../../drama_animation/tummy-feelings-30s-clean.mp4)
 
 A little bear has a big feeling—and a grumbly tummy. 🐻
 
