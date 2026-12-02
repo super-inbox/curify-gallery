@@ -613,3 +613,52 @@ AI换装，真人感藏在这些细节里
 视觉灵感分享。想把自己的图片做成会动的画面，或为品牌、文旅项目制作一组统一风格的视觉内容？我们可以做 AI 视频与批量视觉制作，欢迎私信「视觉」。
 
 #视觉设计 #景观灵感 #光影美学 #AI视频
+
+## Publication sequence · 巴菲特视觉叙事 · 2026-12-02
+
+顺序：V25 → **V26** → **V27**。两篇均为待发布，日期时间未分配；没有提交到平台定时系统，也没有发布。英文版对应 posts_fb.md。这是用户指定的 visual design 编辑设计探索，不改变账号常规定位。上线前复查新闻时效与示例页可访问性；内容记录已准备到前端 review 分支，尚未验证部署。
+
+| 帖子 | 素材 | 状态 |
+|---|---|---|
+| V26 · 六个节点，读懂一生 | [人生时间线](buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202.jpg) | 待发布 · 时间未定 |
+| V27 · 两段关系，两种影响 | 芒格在前，盖茨在后（见下方） | 待发布 · 时间未定 |
+
+### V26 · 六个节点，读懂一生
+
+配图：[buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202.jpg](buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202.jpg)
+
+**文案：**
+
+一个人的一生，不该只剩下一个财富数字。
+
+我们把巴菲特的故事整理成六个节点：奥马哈、投资合伙企业、伯克希尔、慈善承诺、CEO交接，以及人生的终点。
+
+做时间线最难的，不是把所有资料塞进去，而是让读者看得懂每一步。一条连续的路线、六段短文字，再给插画留一点空间，几十年的经历才能慢慢读下去。
+
+图片为AI生成的现代插画演绎，日期依据公开资料整理，不是历史照片。你最想展开了解其中哪一个节点？
+
+#信息图设计 #时间线设计 #视觉叙事 #巴菲特
+
+站内检索词：巴菲特人生时间线。内容页上线后再引导访问：https://www.curify-ai.com/zh/nano-template/serpentine-timeline-infographic/example/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202
+
+### V27 · 两段关系，两种影响
+
+配图顺序：
+1. [buffett-2026-12-02/template-history-timeline-infographic-buffett-munger-partnership-zh-20261202.jpg](buffett-2026-12-02/template-history-timeline-infographic-buffett-munger-partnership-zh-20261202.jpg)
+2. [buffett-2026-12-02/template-serpentine-timeline-infographic-buffett-gates-philanthropy-zh-20261202.jpg](buffett-2026-12-02/template-serpentine-timeline-infographic-buffett-gates-philanthropy-zh-20261202.jpg)
+
+**文案：**
+
+有的人改变你的判断，有的人与你一起做成一件事。
+
+巴菲特与芒格这条线，我们想讲的是：长期伙伴怎样影响投资理念。巴菲特与盖茨这条线，则从相识讲到慈善合作，再讲职务和后续捐赠安排的变化。
+
+同样是人物关系，重点并不一样。因此，两张图保留了统一的纸张、色彩和字体，却用了不同的节点密度。关系图不该只是摆上两张人像，它还要回答：这段关系究竟改变了什么？
+
+图片为AI生成的现代插画演绎。2034年的捐赠安排标为目标，不代表已经完成；也不根据捐赠去向推断私人关系的动机。
+
+#视觉设计 #人物关系 #信息图 #巴菲特 #芒格 #盖茨
+
+站内检索词：巴菲特与芒格、巴菲特与盖茨。上线后可访问：
+- https://www.curify-ai.com/zh/nano-template/history-timeline-infographic/example/template-history-timeline-infographic-buffett-munger-partnership-zh-20261202
+- https://www.curify-ai.com/zh/nano-template/serpentine-timeline-infographic/example/template-serpentine-timeline-infographic-buffett-gates-philanthropy-zh-20261202

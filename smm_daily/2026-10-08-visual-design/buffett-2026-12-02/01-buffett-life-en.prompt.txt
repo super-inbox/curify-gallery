@@ -1,0 +1,13 @@
+Use case: text-localization. Create the ENGLISH edition of this existing Curify template infographic. Preserve the same portrait composition, all recognizable people, illustrations, decorative route, cream/navy/bronze style and hierarchy. Replace ALL Chinese text (including small labels within pictures, building signs and footer) with correct readable English. Adjust line breaks and type sizes for legibility; do not crop, add nodes or invent events. This is an illustrated historical infographic, not documentary photography. Exact English copy:
+TITLE: WARREN BUFFETT
+SUBTITLE: Six milestones of a lifetime
+MILESTONES:
+01 | 1930 | Born in Omaha | The beginning of an investor’s story.
+02 | 1956 | Starts an investment partnership | Built on the trust of family and friends.
+03 | 1965 | Takes control of Berkshire | A new chapter in business begins.
+04 | 2006 | Pledges shares to philanthropy | Wealth directed toward giving.
+05 | JAN 1, 2026 | CEO handover | Greg Abel takes the helm.
+06 | DEC 1, 2026 | A life remembered | Dies at age 96.
+FOOTER: Sources: Berkshire Hathaway, Giving Pledge, AP | As of Dec 2, 2026 | Interpretive illustrations
+Exactly six nodes. Keep serpentine order 01 top-left →02 top-right →03 middle-right →04 middle-left →05 bottom-left →06 bottom-right.
+Keep 1930–2026 beside portrait. Textile mill illustration in1965; no airplanes or railroad businesses in1965. Label ledger Investment Partnership.

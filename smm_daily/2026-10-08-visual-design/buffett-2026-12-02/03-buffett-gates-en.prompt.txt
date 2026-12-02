@@ -1,0 +1,13 @@
+Use case: text-localization. Create the ENGLISH edition of this existing Curify template infographic. Preserve the same portrait composition, all recognizable people, illustrations, decorative route, cream/navy/bronze style and hierarchy. Replace ALL Chinese text (including small labels within pictures, building signs and footer) with correct readable English. Adjust line breaks and type sizes for legibility; do not crop, add nodes or invent events. This is an illustrated historical infographic, not documentary photography. Exact English copy:
+TITLE: BUFFETT & GATES
+SUBTITLE: From friendship to philanthropy
+MILESTONES:
+01 | JUL 5, 1991 | First meeting | A long conversation begins a friendship.
+02 | 2006 | Philanthropic partnership | Buffett pledges donations and becomes a foundation trustee.
+03 | 2010 | The Giving Pledge | Buffett, Bill Gates and Melinda Gates launch the initiative.
+04 | 2021 | Steps down as trustee | Buffett leaves his foundation governance role.
+05 | JUL 2026 | Future giving plans | Goal: donate remaining shares to four family foundations by the end of 2034.
+06 | DEC 1, 2026 | Buffett dies | A history of friendship and philanthropy remains.
+FOOTER: Sources: Gates Notes, Gates Foundation, Giving Pledge, Berkshire Hathaway | As of Dec 2, 2026 | Interpretive illustrations
+Exactly six nodes. Keep serpentine order 01 top-left →02 top-right →03 middle-right →04 middle-left →05 bottom-left →06 bottom-right.
+Portrait labels Warren Buffett and Bill Gates. Small building labels: Family Foundation; document label: Gates Foundation / Governance; pledge placard: Giving Pledge. Retain young Bill Gates in1991; retain four office buildings, not gravestones, in node05. Future2034 is a GOAL, not a completed event.

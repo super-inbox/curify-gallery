@@ -1,0 +1,43 @@
+[
+  {
+    "title": "WARREN BUFFETT",
+    "subtitle": "Six milestones of a lifetime",
+    "milestones": "01 | 1930 | Born in Omaha | The beginning of an investor’s story.\n02 | 1956 | Starts an investment partnership | Built on the trust of family and friends.\n03 | 1965 | Takes control of Berkshire | A new chapter in business begins.\n04 | 2006 | Pledges shares to philanthropy | Wealth directed toward giving.\n05 | JAN 1, 2026 | CEO handover | Greg Abel takes the helm.\n06 | DEC 1, 2026 | A life remembered | Dies at age 96.",
+    "footer": "Sources: Berkshire Hathaway, Giving Pledge, AP | As of Dec 2, 2026 | Interpretive illustrations",
+    "id": "01-buffett-life-en",
+    "template_id": "template-serpentine-timeline-infographic",
+    "source": "/Users/qqwjq/.codex/visualizations/2026/10/10/01a1262e-1849-7a20-a4b4-0497a4116f72/buffett-20261202/01-buffett-life.png",
+    "prompt": "Use case: text-localization. Create the ENGLISH edition of this existing Curify template infographic. Preserve the same portrait composition, all recognizable people, illustrations, decorative route, cream/navy/bronze style and hierarchy. Replace ALL Chinese text (including small labels within pictures, building signs and footer) with correct readable English. Adjust line breaks and type sizes for legibility; do not crop, add nodes or invent events. This is an illustrated historical infographic, not documentary photography. Exact English copy:\nTITLE: WARREN BUFFETT\nSUBTITLE: Six milestones of a lifetime\nMILESTONES:\n01 | 1930 | Born in Omaha | The beginning of an investor’s story.\n02 | 1956 | Starts an investment partnership | Built on the trust of family and friends.\n03 | 1965 | Takes control of Berkshire | A new chapter in business begins.\n04 | 2006 | Pledges shares to philanthropy | Wealth directed toward giving.\n05 | JAN 1, 2026 | CEO handover | Greg Abel takes the helm.\n06 | DEC 1, 2026 | A life remembered | Dies at age 96.\nFOOTER: Sources: Berkshire Hathaway, Giving Pledge, AP | As of Dec 2, 2026 | Interpretive illustrations\nExactly six nodes. Keep serpentine order 01 top-left →02 top-right →03 middle-right →04 middle-left →05 bottom-left →06 bottom-right.\nKeep 1930–2026 beside portrait. Textile mill illustration in1965; no airplanes or railroad businesses in1965. Label ledger Investment Partnership.",
+    "final_file": "/Users/qqwjq/.codex/visualizations/2026/10/10/01a1262e-1849-7a20-a4b4-0497a4116f72/buffett-20261202/01-buffett-life-en.png",
+    "sha256": "75a74da13e3555bbee1531f6a19934df4fa0bb7bdce08c6fc0f2bc05c9827920",
+    "qa_status": "reviewed"
+  },
+  {
+    "title": "BUFFETT & MUNGER",
+    "subtitle": "The partnership that reshaped an investing philosophy",
+    "milestones": "1959 | First meeting | Two Omaha natives begin a lasting friendship.\n1965 | A shift in philosophy | Munger urges buying wonderful businesses at fair prices.\nNOV 28, 2023 | Munger dies | A long partnership leaves a lasting influence.\n2024 | A public tribute | In the 2023 annual report, Buffett calls Munger Berkshire’s architect.",
+    "footer": "Source: Berkshire Hathaway 2023 Annual Report (published 2024) | Interpretive illustrations",
+    "closing": "A great partner can change the way you think.",
+    "id": "02-buffett-munger-en",
+    "template_id": "template-history-timeline-infographic",
+    "source": "/Users/qqwjq/.codex/visualizations/2026/10/10/01a1262e-1849-7a20-a4b4-0497a4116f72/buffett-20261202/02-buffett-munger.png",
+    "prompt": "Use case: text-localization. Create the ENGLISH edition of this existing Curify template infographic. Preserve the same portrait composition, all recognizable people, illustrations, decorative route, cream/navy/bronze style and hierarchy. Replace ALL Chinese text (including small labels within pictures, building signs and footer) with correct readable English. Adjust line breaks and type sizes for legibility; do not crop, add nodes or invent events. This is an illustrated historical infographic, not documentary photography. Exact English copy:\nTITLE: BUFFETT & MUNGER\nSUBTITLE: The partnership that reshaped an investing philosophy\nMILESTONES:\n1959 | First meeting | Two Omaha natives begin a lasting friendship.\n1965 | A shift in philosophy | Munger urges buying wonderful businesses at fair prices.\nNOV 28, 2023 | Munger dies | A long partnership leaves a lasting influence.\n2024 | A public tribute | In the 2023 annual report, Buffett calls Munger Berkshire’s architect.\nFOOTER: Source: Berkshire Hathaway 2023 Annual Report (published 2024) | Interpretive illustrations\nBOTTOM EDITORIAL SUMMARY (not a direct quotation): A great partner can change the way you think.\nPortrait labels: Warren Buffett; Charlie Munger. Book label: Berkshire Hathaway / 2023 Annual Report. Four milestones only.",
+    "final_file": "/Users/qqwjq/.codex/visualizations/2026/10/10/01a1262e-1849-7a20-a4b4-0497a4116f72/buffett-20261202/02-buffett-munger-en.png",
+    "sha256": "9de7eb254859a7b667599496496f7097f2ce3cf1d6e6f88712a441e4bb6947da",
+    "qa_status": "reviewed"
+  },
+  {
+    "title": "BUFFETT & GATES",
+    "subtitle": "From friendship to philanthropy",
+    "milestones": "01 | JUL 5, 1991 | First meeting | A long conversation begins a friendship.\n02 | 2006 | Philanthropic partnership | Buffett pledges donations and becomes a foundation trustee.\n03 | 2010 | The Giving Pledge | Buffett, Bill Gates and Melinda Gates launch the initiative.\n04 | 2021 | Steps down as trustee | Buffett leaves his foundation governance role.\n05 | JUL 2026 | Future giving plans | Goal: donate remaining shares to four family foundations by the end of 2034.\n06 | DEC 1, 2026 | Buffett dies | A history of friendship and philanthropy remains.",
+    "footer": "Sources: Gates Notes, Gates Foundation, Giving Pledge, Berkshire Hathaway | As of Dec 2, 2026 | Interpretive illustrations",
+    "id": "03-buffett-gates-en",
+    "template_id": "template-serpentine-timeline-infographic",
+    "source": "/Users/qqwjq/.codex/visualizations/2026/10/10/01a1262e-1849-7a20-a4b4-0497a4116f72/buffett-20261202/03-buffett-gates.png",
+    "prompt": "Use case: text-localization. Create the ENGLISH edition of this existing Curify template infographic. Preserve the same portrait composition, all recognizable people, illustrations, decorative route, cream/navy/bronze style and hierarchy. Replace ALL Chinese text (including small labels within pictures, building signs and footer) with correct readable English. Adjust line breaks and type sizes for legibility; do not crop, add nodes or invent events. This is an illustrated historical infographic, not documentary photography. Exact English copy:\nTITLE: BUFFETT & GATES\nSUBTITLE: From friendship to philanthropy\nMILESTONES:\n01 | JUL 5, 1991 | First meeting | A long conversation begins a friendship.\n02 | 2006 | Philanthropic partnership | Buffett pledges donations and becomes a foundation trustee.\n03 | 2010 | The Giving Pledge | Buffett, Bill Gates and Melinda Gates launch the initiative.\n04 | 2021 | Steps down as trustee | Buffett leaves his foundation governance role.\n05 | JUL 2026 | Future giving plans | Goal: donate remaining shares to four family foundations by the end of 2034.\n06 | DEC 1, 2026 | Buffett dies | A history of friendship and philanthropy remains.\nFOOTER: Sources: Gates Notes, Gates Foundation, Giving Pledge, Berkshire Hathaway | As of Dec 2, 2026 | Interpretive illustrations\nExactly six nodes. Keep serpentine order 01 top-left →02 top-right →03 middle-right →04 middle-left →05 bottom-left →06 bottom-right.\nPortrait labels Warren Buffett and Bill Gates. Small building labels: Family Foundation; document label: Gates Foundation / Governance; pledge placard: Giving Pledge. Retain young Bill Gates in1991; retain four office buildings, not gravestones, in node05. Future2034 is a GOAL, not a completed event.",
+    "final_file": "/Users/qqwjq/.codex/visualizations/2026/10/10/01a1262e-1849-7a20-a4b4-0497a4116f72/buffett-20261202/03-buffett-gates-en.png",
+    "sha256": "238361ab2426389b72f4d08499cdecdaa404aa7fe95ca86e1ba007cafea210bd",
+    "qa_status": "reviewed",
+    "qa_revision": "Corrected node02 (2006) sign from Giving Pledge to Gates Foundation, leaving node03 (2010) unchanged."
+  }
+]

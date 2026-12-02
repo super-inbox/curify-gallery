@@ -231,3 +231,52 @@ A little visual inspiration. Want to bring your own images to life, or build a c
 Visit https://curify-ai.com
 
 #VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction #Curify
+
+## Publication sequence · Buffett visual stories · 2026-12-02
+
+Sequence: V25 → **V26** → **V27**. Both queued, date/time unassigned; not platform-scheduled or published. English edition of the Chinese sequence in posts_rednote.md. This is the user-requested visual-design editorial exploration lane, not a change to the account's default positioning. V27 intentionally uses two images to compare two relationships; this is an exploration format, not a claim of proven carousel performance. Recheck news context and example URLs before publication; frontend content is on the review branch, deployment not yet verified.
+
+| Post | Images | Status |
+|---|---|---|
+| V26 · A lifetime in six turning points | [template-serpentine-timeline-infographic-warren-buffett-life-en-20261202.jpg](buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-en-20261202.jpg) | Queued · Unassigned |
+| V27 · Two relationships, two kinds of influence | Munger first, Gates second (links below) | Queued · Unassigned |
+
+### V26 · A lifetime in six turning points
+
+Attach: [buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-en-20261202.jpg](buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-en-20261202.jpg)
+
+**Caption:**
+
+A lifetime is more than a net-worth number.
+
+This illustrated timeline follows six moments in Warren Buffett’s story: Omaha, an investment partnership, Berkshire, a commitment to giving, the CEO handover, and a life remembered.
+
+The design challenge: make decades easy to follow without turning a person into a wall of statistics. One continuous route, six short chapters, and room for the illustrations to breathe.
+
+AI-generated interpretive illustrations, with source-backed dates. Which turning point would you want to explore in more detail?
+
+#VisualStorytelling #TimelineDesign #InformationDesign #WarrenBuffett
+
+Optional first-comment destination after deployment check: https://www.curify-ai.com/nano-template/serpentine-timeline-infographic/example/template-serpentine-timeline-infographic-warren-buffett-life-en-20261202
+
+### V27 · Two relationships, two kinds of influence
+
+Attach in this order:
+1. [buffett-2026-12-02/template-history-timeline-infographic-buffett-munger-partnership-en-20261202.jpg](buffett-2026-12-02/template-history-timeline-infographic-buffett-munger-partnership-en-20261202.jpg)
+2. [buffett-2026-12-02/template-serpentine-timeline-infographic-buffett-gates-philanthropy-en-20261202.jpg](buffett-2026-12-02/template-serpentine-timeline-infographic-buffett-gates-philanthropy-en-20261202.jpg)
+
+**Caption:**
+
+Some relationships change how we think. Others change what we build together.
+
+With Charlie Munger, the story is about a partnership that helped reshape an investing philosophy. With Bill Gates, it moves from a first conversation to philanthropic collaboration, then to changes in formal roles and future giving plans.
+
+Two illustrated timelines, one consistent visual language. Different relationships need different story structures—not just different portraits.
+
+AI-generated interpretive illustrations. The future-giving milestone is a stated goal, not a completed donation; the images do not speculate about personal motives.
+
+#VisualStorytelling #EditorialDesign #InformationDesign #Buffett #Munger #BillGates
+
+Optional first-comment destinations after deployment check:
+- https://www.curify-ai.com/nano-template/history-timeline-infographic/example/template-history-timeline-infographic-buffett-munger-partnership-en-20261202
+- https://www.curify-ai.com/nano-template/serpentine-timeline-infographic/example/template-serpentine-timeline-infographic-buffett-gates-philanthropy-en-20261202

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "01-buffett-life",
+    "prompt": "Make one precise correction to this finished Chinese timeline poster. In milestone 03 (1965, 掌舵伯克希尔), remove the three small decorative panels showing a jet, train, and storage tanks, which misleadingly imply these businesses were already present in 1965. Keep the textile mill illustration and replace just the vacated small panels with period-appropriate textile spools / woven fabric or subtle blank landscape. Preserve every Chinese character, date, label, portrait elsewhere, S-route and all layout, colors, footer unchanged. Do not edit any other area."
+  },
+  {
+    "id": "03-buffett-gates",
+    "prompt": "Two precise visual corrections to this finished Chinese timeline poster; keep all Chinese/English text, dates, numbering, route, layout, palette and footer identical. (1) In bottom-left milestone05, replace the four upright stone slabs surrounded by flowers (they look like graves) with four clearly recognizable small civic foundation OFFICE BUILDINGS with windows, entrance doors, flat rectangular facades, modest landscaping, each labeled 家族基金会. No tombstones, memorials, graves, flowers or funeral imagery in milestone05; it represents philanthropy administration. (2) In top-left milestone01 dated1991.07.05, make the two men in the SMALL conversation scene age-appropriate: Warren Buffett about60, Bill Gates about35 with brown hair and youthful face, preserving recognizable identities. Leave the two large header portraits, all other event illustrations, and the memorial portrait in milestone06 untouched. Preserve the exact number and order of six nodes."
+  }
+]

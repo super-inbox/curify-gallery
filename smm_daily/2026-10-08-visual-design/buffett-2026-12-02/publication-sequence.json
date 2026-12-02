@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "status": "queued_not_scheduled_or_published",
+  "sequence_after": "V25",
+  "posts": [
+    {
+      "post_id": "V26",
+      "en": {
+        "file": "../posts_fb.md",
+        "assets": [
+          "buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-en-20261202.jpg"
+        ]
+      },
+      "zh": {
+        "file": "../posts_rednote.md",
+        "assets": [
+          "buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202.jpg"
+        ]
+      },
+      "scheduled_at": null
+    },
+    {
+      "post_id": "V27",
+      "en": {
+        "file": "../posts_fb.md",
+        "assets": [
+          "buffett-2026-12-02/template-history-timeline-infographic-buffett-munger-partnership-en-20261202.jpg",
+          "buffett-2026-12-02/template-serpentine-timeline-infographic-buffett-gates-philanthropy-en-20261202.jpg"
+        ]
+      },
+      "zh": {
+        "file": "../posts_rednote.md",
+        "assets": [
+          "buffett-2026-12-02/template-history-timeline-infographic-buffett-munger-partnership-zh-20261202.jpg",
+          "buffett-2026-12-02/template-serpentine-timeline-infographic-buffett-gates-philanthropy-zh-20261202.jpg"
+        ]
+      },
+      "scheduled_at": null
+    }
+  ]
+}
