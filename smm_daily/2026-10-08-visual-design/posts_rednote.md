@@ -616,12 +616,12 @@ AI换装，真人感藏在这些细节里
 
 ## Publication sequence · 巴菲特视觉叙事 · 2026-12-02
 
-顺序：V25 → **V26** → **V27**。两篇均为待发布，日期时间未分配；没有提交到平台定时系统，也没有发布。英文版对应 posts_fb.md。这是用户指定的 visual design 编辑设计探索，不改变账号常规定位。上线前复查新闻时效与示例页可访问性；内容记录已准备到前端 review 分支，尚未验证部署。
+顺序：V25 → **V26** → **V27**。两篇于 2026-12-02 提交快手和抖音。小红书两篇已备稿，待点击发布。英文版对应 posts_fb.md。这是用户指定的 visual design 编辑设计探索，不改变账号常规定位。上线前复查新闻时效与示例页可访问性；内容记录已准备到前端 review 分支，尚未验证部署。
 
 | 帖子 | 素材 | 状态 |
 |---|---|---|
-| V26 · 六个节点，读懂一生 | [人生时间线](buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202.jpg) | 待发布 · 时间未定 |
-| V27 · 两段关系，两种影响 | 芒格在前，盖茨在后（见下方） | 待发布 · 时间未定 |
+| V26 · 六个节点，读懂一生 | [人生时间线](buffett-2026-12-02/template-serpentine-timeline-infographic-warren-buffett-life-zh-20261202.jpg) | 快手已提交（审核中） · 抖音后台已收录 · 小红书已备稿待提交 · 2026-12-02 |
+| V27 · 两段关系，两种影响 | 芒格在前，盖茨在后（见下方） | 快手已提交（审核中） · 抖音后台已收录 · 小红书已备稿待提交 · 2026-12-02 |
 
 ### V26 · 六个节点，读懂一生
 
@@ -657,7 +657,7 @@ AI换装，真人感藏在这些细节里
 
 图片为AI生成的现代插画演绎。2034年的捐赠安排标为目标，不代表已经完成；也不根据捐赠去向推断私人关系的动机。
 
-#视觉设计 #人物关系 #信息图 #巴菲特 #芒格 #盖茨
+#视觉设计 #人物关系 #信息图 #巴菲特
 
 站内检索词：巴菲特与芒格、巴菲特与盖茨。上线后可访问：
 - https://www.curify-ai.com/zh/nano-template/history-timeline-infographic/example/template-history-timeline-infographic-buffett-munger-partnership-zh-20261202

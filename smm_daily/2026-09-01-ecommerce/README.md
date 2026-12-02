@@ -1,6 +1,6 @@
 # E-commerce — Facebook / Instagram + 快手 + 小红书, one folder (2026-09-01 … 09-18)
 
-- 2026-12-02 · **C21 · KOC 种草 · 真实感 · 美区带货** · [中文队列与文案](posts_rednote_kuaishou.md#c21--koc-种草--美区带货) · [English queue and draft](posts_fb.md#e-koc-ugc--c21--creator-style-demos-for-us-ecommerce)。第三方 AI 模拟种草参考，原片转载待授权，日期待定。
+- 2026-12-02 · **C21 · KOC 种草 · 真实感 · 美区带货** · [中文队列与文案](posts_rednote_kuaishou.md#c21--koc-种草--美区带货) · [English queue and draft](posts_fb.md#e-koc-ugc--c21--creator-style-demos-for-us-ecommerce)。第三方 AI 模拟种草参考，用户确认可进入排期，日期待定。
 
 - 2026-10-30 · Jade Portal 原创强动效广告：[成片与制作记录](../../ecommerce_ad_videos/jade-portal-2026-10-30/README.md) · [小红书 C12 发布表](posts_rednote_kuaishou.md#publication-schedule) · [Instagram IG-E1 发布表](posts_fb.md#publication-schedule)。成片就绪，本地待发布，未预约、未发布；日期待定。
 

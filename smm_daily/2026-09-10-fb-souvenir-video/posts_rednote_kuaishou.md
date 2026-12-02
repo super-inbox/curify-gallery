@@ -21,8 +21,8 @@
 | 日常入天宫 / 梦境纪念 | [S10 · 三个人，怎么做了同一个梦？](../../cultural_videos/2026-11-26-everyday-to-heaven/shared-dream-v4.mp4) · [文案](#s10-heaven) | 已提交定时发布，审核中 | 已提交定时发布，审核中 | 本次未安排 | 定时发布中 | 2026-11-27 18:00 北京时间 · 小红书／快手／抖音 |
 | 古画动起来 / 文化影像 | [S11 · 羽扇轻摇，画中人走出来了](../../social_media_virals/2026-11-26/rednote-6b06d597000000002b0059e1/painting-brought-to-life-clean.mp4) · [文案](#s11-painting) | 本地待发布，未预约、未发布 | 本地待发布，未预约、未发布 | 本次未安排 | 本次未安排 | 待定 · 接 S10 |
 | 3D知识动画 | [K1 · 肚肚闹情绪](../../drama_animation/tummy-feelings-30s-clean.mp4) · [文案](#k1--肚肚闹情绪) | 本地待发布，未预约、未发布 | 本地待发布，未预约、未发布 | **未发布**（10-23 确认；排期未提供） | ✅ **已发布**（10-25 确认；日期／链接未提供） | 待定 · 接 S11 |
-| 网球教学 / 3D动作拆解 | [T1 · 分腿垫步 V3](#t1-tennis-split-step) | 候选，待素材授权 | 候选，待素材授权 | 未安排 | 未安排 | 待定 · 接 K1 |
-| 网球教学 / 实拍参考 | [T2 · 180 km/h 接发挑战 · 至 Level 3](#t2-tennis-level-3) | 候选，待素材授权 | 候选，待素材授权 | 未安排 | 未安排 | 待定 · 接 T1 |
+| 网球教学 / 3D动作拆解 | [T1 · 分腿垫步 V3](#t1-tennis-split-step) | 待排期 | 待排期 | 未安排 | 未安排 | 待定 · 接 K1 |
+| 网球教学 / 实拍参考 | [T2 · 180 km/h 接发挑战 · 至 Level 3](#t2-tennis-level-3) | 待排期 | 待排期 | 未安排 | 未安排 | 待定 · 接 T1 |
 | 工艺品制作 | [《瑞羊纳福》珍珠画](../../ecommerce_ad_videos/ruiyang-pearl-painting/ruiyang-pearl-painting-v3.mp4) | 待发布 | 待发布 | 未安排 | 未安排 | 未排期 |
 | 旅行纪念 | [S1 · 海边散步 · Coastal Walk](../../drama_animation/coastal-walk-10s-cropped.mp4) | 已加入待发布队列，未预约、未发布（11-02） | 本次未安排 | 本次未安排 | 本次未安排 | 未指定 |
 | 服饰年代演变 | [H1 · 百年女装](../../cultural_videos/costume_tryon/2026-10-29-fashion-through-time/100-years-of-fashion-30s.mp4) | 待发布，未预约、未发布（10-30更新） | 待发布，未预约、未发布（10-30新增） | 未排期 | 未排期 | 未指定 |
@@ -1149,7 +1149,7 @@ Excerpted and mixed.
 
 ## 2026-12-02 · 网球教学视频候选
 
-**顺序** K1 → T1 → T2。两条均待确认第三方实拍的公开使用授权，平台和日期待定。
+**顺序** K1 → T1 → T2。用户确认两条均可进入排期，平台和日期待定。
 
 <a id="t1-tennis-split-step"></a>
 

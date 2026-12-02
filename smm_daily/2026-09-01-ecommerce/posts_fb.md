@@ -6,8 +6,8 @@
 
 | Platform | Status | Post | Format | Asset | Destination / schedule | Found via / series | Comments | DMs | Samples |
 |---|---|---|---|---|---|---|---|---|---|
-| Facebook | ⚠️ Queued candidate; source reuse pending | **E-KOC-UGC · C21** · Creator-style demos for US ecommerce | video draft · 15.07s · 3:4 | [Xiaohongshu reference](https://www.xiaohongshu.com/explore/6a7073300000000025016c1b) | After C20 in the ecommerce sequence; date unassigned | E-commerce · creator-style product demo / US social commerce | | | |
-| Instagram | ⚠️ Queued candidate; source reuse pending | **E-KOC-UGC · C21** · Creator-style demos for US ecommerce | video draft · 15.07s · 3:4 | [Xiaohongshu reference](https://www.xiaohongshu.com/explore/6a7073300000000025016c1b) | After C20 in the ecommerce sequence; date unassigned | E-commerce · creator-style product demo / US social commerce | | | |
+| Facebook | ◻︎ Queued; date unassigned | **E-KOC-UGC · C21** · Creator-style demos for US ecommerce | video draft · 15.07s · 3:4 | [Xiaohongshu reference](https://www.xiaohongshu.com/explore/6a7073300000000025016c1b) | After C20 in the ecommerce sequence; date unassigned | E-commerce · creator-style product demo / US social commerce | | | |
+| Instagram | ◻︎ Queued; date unassigned | **E-KOC-UGC · C21** · Creator-style demos for US ecommerce | video draft · 15.07s · 3:4 | [Xiaohongshu reference](https://www.xiaohongshu.com/explore/6a7073300000000025016c1b) | After C20 in the ecommerce sequence; date unassigned | E-commerce · creator-style product demo / US social commerce | | | |
 | Facebook | ◻︎ Queued; not scheduled or published | **E-WINTER · C19** · Winter styling in motion | native video · 60.43s · 16:9 | [Local video](../../social_media_virals/2026-11-30/douyin-7706431521015500095/7706431521015500095.mp4) | After C18; date / time unassigned | E-commerce · apparel styling / batch visual production | | | |
 | Instagram | ◷ Scheduled · confirmed on Instagram | **E-WINTER · C19** · Winter styling in motion | native video · 60.43s · 16:9 | [Local video](../../social_media_virals/2026-11-30/douyin-7706431521015500095/7706431521015500095.mp4) | 2026-12-02 18:00 Beijing time | E-commerce · apparel styling / batch visual production | | | |
 | YouTube | ◷ Scheduled via API | **E-WINTER · C19** · Winter styling in motion | native video · 60.43s · 16:9 | [Local video](../../social_media_virals/2026-11-30/douyin-7706431521015500095/7706431521015500095.mp4) | 2026-12-02 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/3q7JY0qJ12M/edit) | E-commerce · apparel styling / batch visual production | | | |
@@ -2075,7 +2075,7 @@ Explore: https://curify-ai.com
 
 ## E-KOC-UGC · C21 · Creator-style demos for US ecommerce
 
-**Status** · Added 2026-12-02 as a Facebook and Instagram draft candidate. Source-video reuse permission is pending. No date assigned.
+**Status** · Added 2026-12-02 as a Facebook and Instagram draft candidate. User cleared the item for scheduling. No date assigned.
 
 **Reference** · Third-party simulated AI creator demo · 15.07s · 720 × 960 · local file `ecommerce_ad_videos/rednote-ugc-product-promo-6a7073300000000025016c1b.mp4`. [模拟UGC种草视频🥤 on Xiaohongshu](https://www.xiaohongshu.com/explore/6a7073300000000025016c1b)
 

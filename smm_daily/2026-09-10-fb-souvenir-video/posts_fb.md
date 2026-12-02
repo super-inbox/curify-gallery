@@ -19,8 +19,8 @@
 | [S10 · Different Doors, the Same Dream](../../cultural_videos/2026-11-26-everyday-to-heaven/shared-dream-v4.mp4) · [Caption](#s10-heaven) | Scheduled · @curify_ai | Local queue; not scheduled / not published | [Scheduled · YouTube Shorts](https://youtube.com/shorts/_Fr4Gzf8jXI) | Scheduled · Douyin | 2026-11-27 18:00 Beijing time · Instagram / YouTube / Douyin |
 | [S11 · When a Painting Comes to Life](../../social_media_virals/2026-11-26/rednote-6b06d597000000002b0059e1/painting-brought-to-life-clean.mp4) · [Caption](#s11-painting) | Local queue; not scheduled / not published | Local queue; not scheduled / not published | Not assigned | Not assigned | Unassigned · after S10 |
 | [K1 · Tummy Feelings](../../drama_animation/tummy-feelings-30s-clean.mp4) · [Caption](#k1--tummy-feelings) | Local queue; not scheduled / not published | Local queue; not scheduled / not published | Not recorded | Not recorded | Unassigned · after S11 |
-| [T1 · Tennis Split Step · V3](#t1-tennis-split-step) | On hold · footage clearance | On hold · footage clearance | Not assigned | Not assigned | Unassigned · after K1 |
-| [T2 · Tennis Serve Return · Through Level 3](#t2-tennis-level-3) | On hold · footage clearance | On hold · footage clearance | Not assigned | Not assigned | Unassigned · after T1 |
+| [T1 · Tennis Split Step · V3](#t1-tennis-split-step) | Queued · date unassigned | Queued · date unassigned | Not assigned | Not assigned | Unassigned · after K1 |
+| [T2 · Tennis Serve Return · Through Level 3](#t2-tennis-level-3) | Queued · date unassigned | Queued · date unassigned | Not assigned | Not assigned | Unassigned · after T1 |
 | [Pearl painting · 瑞羊纳福](../../ecommerce_ad_videos/ruiyang-pearl-painting/ruiyang-pearl-painting-v3.mp4) | Not requested | Queued / unpublished | Not recorded | Not recorded | Not scheduled |
 | [S1 · Coastal Walk](../../drama_animation/coastal-walk-10s-cropped.mp4) | Not requested | Queued / draft; not scheduled / not published | Not recorded | Not recorded | Not specified |
 | [H1 · 100 Years of Fashion](../../cultural_videos/costume_tryon/2026-10-29-fashion-through-time/100-years-of-fashion-30s.mp4) | Queued / not scheduled / not published | Queued / not scheduled / not published | Not recorded | Not recorded | Not specified |
@@ -1054,7 +1054,7 @@ Explore: https://curify-ai.com
 
 ## 2026-12-02 · Tennis instruction video candidates
 
-**Sequence:** K1 → T1 → T2. Both candidates are on hold pending public reuse clearance for the third-party footage. Platform dates are unassigned.
+**Sequence:** K1 → T1 → T2. User cleared both candidates for scheduling. Platform dates are unassigned.
 
 <a id="t1-tennis-split-step"></a>
 
