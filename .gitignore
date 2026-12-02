@@ -22,3 +22,6 @@ cultural_videos/创意西安v1.m4v
 
 # 2026-10-09: third-party moodboard screenshots — internal comparison only, never published.
 smm_daily/2026-10-08-visual-design/references/
+
+# Tennis review videos contain third-party footage and stay local.
+/drama_animation/2026-12-02-tennis-tutorial/*.mp4

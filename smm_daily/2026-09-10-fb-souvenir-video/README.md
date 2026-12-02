@@ -34,3 +34,5 @@
 - 2026-11-26 · S11「羽扇轻摇，画中人走出来了」：第三方古画动效参考，10秒竖屏；加入[英文 FB / Instagram 队列](posts_fb.md#s11-painting)和[中文小红书／快手队列](posts_rednote_kuaishou.md#s11-painting)，接 S10，未预约、未发布；CTA 为图片动起来与 visual production。视频仅本地保存。
 
 - 2026-12-01 · K1《肚肚闹情绪》：30 秒儿童 3D 科普动画。接在 S11 后加入 Facebook、Instagram、小红书和快手的本地待发布序列，日期待定。[无水印视频](../../drama_animation/tummy-feelings-30s-clean.mp4) · [英文文案](posts_fb.md#k1--tummy-feelings) · [中文文案](posts_rednote_kuaishou.md#k1--肚肚闹情绪)。
+
+- 2026-12-02 · 网球教学候选接在 K1 后，顺序为 T1 → T2。T1 [《分腿垫步》V3 隔网机位版](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v3-across-net.mp4) 15 秒，T2 [《180 km/h 接发挑战》从片头到 Level 3](../../drama_animation/2026-12-02-tennis-tutorial/tennis-serve-original-through-level-3.mp4) 16.3 秒。两条均待确认第三方实拍的公开使用授权，视频仅供本地审看，平台和日期待定。[中文队列](posts_rednote_kuaishou.md#tennis-queue-20261202) · [English queue](posts_fb.md#tennis-queue-20261202)。
