@@ -45,6 +45,8 @@ for one product category, already published on RedNote, and it shows the same ba
 | 🗓️ 2026-12-04 18:00 | **V23** A snow road into a golden sky | Landscape video reference | — | [19.37s video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-04 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/HC2q4SH-mc4/edit) |
 | 🗓️ 2026-12-05 18:00 | **V24** Seven seconds of light breaking through | Landscape video reference | — | [7.17s video](../../social_media_virals/2026-11-30/sunset-view.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-05 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/-D2L_IKKDYg/edit) |
 | 🗓️ 2026-12-06 18:00 | **V25** One landmark. An ocean of clouds. | Landscape video reference | — | [15.13s video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) | 📦 Batch visual production | Confirmed in Instagram scheduled content · Beijing time; YouTube scheduled via API for 2026-12-06 18:00 Beijing time · [YouTube Studio](https://studio.youtube.com/video/GjKOVBkZlKM/edit) |
+| ◻︎ | **V28** A sled ride beneath a sky of fire | Aurora video reference | — | [6.62s video](../../social_media_virals/2026-12-03/iJKtpPdrw_peFGvv.mp4) | 📦 Batch visual production | V28 → V29; date unassigned; not scheduled/published |
+| ◻︎ | **V29** One run beneath a dancing sky | Aurora video reference | — | [7.48s video](../../social_media_virals/2026-12-03/KhTe7GuDxaD83uNX.mp4) | 📦 Batch visual production | V28 → V29; date unassigned; not scheduled/published |
 
 **Original suggested order (existing schedule takes precedence):** V3 → V2 → V11 → V12 → V4 → V13 → V1 → V8 → V14 → V6 → V10 → V9 → V7 → V5.
 This differs from RedNote on purpose: English-text and fashion carousels go first, and
@@ -499,3 +501,36 @@ A little visual inspiration. Want to bring your own images to life, or build a c
 Visit https://curify-ai.com
 
 #VisualDesign #LandscapeInspiration #LightAndColor #VisualProduction
+
+
+## 2026-12-03 · Aurora and snow videos
+
+Added 2026-12-03: V28 → V29, following the existing platform queue (after V27 on Facebook). Queued only; dates unassigned, not platform-scheduled or published. User-supplied videos remain local with filenames and audio unchanged. Creator, source URL, location and capture/generation method were not supplied; these are visual references, not claimed as Curify productions or verified documentary footage.
+
+### V28 · A sled ride beneath a sky of fire
+
+[Local video](../../social_media_virals/2026-12-03/iJKtpPdrw_peFGvv.mp4) · 6.62s · 720 × 1280 · 9:16
+
+**Caption:**
+
+Snow beneath the sled. A sky that looks like fire overhead. Would you slow down to watch, or keep chasing the light?
+
+A little visual inspiration. Want to bring your own images to life or create a consistent video series for your brand or destination? Curify offers AI video and visual production in batches.
+
+Explore https://curify-ai.com
+
+#Aurora #WinterScenes #VisualInspiration #VisualProduction #Curify
+
+### V29 · One run beneath a dancing sky
+
+[Local video](../../social_media_virals/2026-12-03/KhTe7GuDxaD83uNX.mp4) · 7.48s · 720 × 1280 · 9:16
+
+**Caption:**
+
+A quiet slope, two riders, and ribbons of green and violet overhead. Sometimes the sky steals the whole scene.
+
+A little visual inspiration. Want to bring your own images to life or create a consistent video series for your brand or destination? Curify offers AI video and visual production in batches.
+
+Explore https://curify-ai.com
+
+#Aurora #WinterScenes #VisualInspiration #VisualProduction #Curify

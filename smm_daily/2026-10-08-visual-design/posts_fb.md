@@ -10,6 +10,8 @@ Follows V21 in the existing queue. All four are queued, not scheduled or publish
 | **V23** · A snow road into a golden sky | [19.37s video](../../social_media_virals/2026-11-30/norway-stunning-view.mp4) | ◻︎ Queued | Unassigned |
 | **V24** · Seven seconds of light breaking through | [7.17s video](../../social_media_virals/2026-11-30/sunset-view.mp4) | ◻︎ Queued | Unassigned |
 | **V25** · One landmark. An ocean of clouds. | [15.13s video](../../social_media_virals/2026-11-30/brazil-jesus-statue.mp4) | ◻︎ Queued | Unassigned |
+| **V28** · A sled ride beneath a sky of fire | [6.62s video](../../social_media_virals/2026-12-03/iJKtpPdrw_peFGvv.mp4) | ◻︎ Queued; after V27 | Unassigned |
+| **V29** · One run beneath a dancing sky | [7.48s video](../../social_media_virals/2026-12-03/KhTe7GuDxaD83uNX.mp4) | ◻︎ Queued; after V27 | Unassigned |
 
 
 Status: DRAFT — not published. Two independent single-image posts, for commercial photography / creative-production audiences. This is an intentional B2B exploration, not the culture account's default feed format. Sell production capacity under the studio's art direction. Reference screenshots (`references/`) are third-party moodboards for internal comparison only — never posted, not in git.
@@ -280,3 +282,36 @@ AI-generated interpretive illustrations. The future-giving milestone is a stated
 Optional first-comment destinations after deployment check:
 - https://www.curify-ai.com/nano-template/history-timeline-infographic/example/template-history-timeline-infographic-buffett-munger-partnership-en-20261202
 - https://www.curify-ai.com/nano-template/serpentine-timeline-infographic/example/template-serpentine-timeline-infographic-buffett-gates-philanthropy-en-20261202
+
+
+## 2026-12-03 · Aurora and snow videos
+
+Added 2026-12-03: V28 → V29, following the existing platform queue (after V27 on Facebook). Queued only; dates unassigned, not platform-scheduled or published. User-supplied videos remain local with filenames and audio unchanged. Creator, source URL, location and capture/generation method were not supplied; these are visual references, not claimed as Curify productions or verified documentary footage.
+
+### V28 · A sled ride beneath a sky of fire
+
+[Local video](../../social_media_virals/2026-12-03/iJKtpPdrw_peFGvv.mp4) · 6.62s · 720 × 1280 · 9:16
+
+**Caption:**
+
+Snow beneath the sled. A sky that looks like fire overhead. Would you slow down to watch, or keep chasing the light?
+
+A little visual inspiration. Want to bring your own images to life or create a consistent video series for your brand or destination? Curify offers AI video and visual production in batches.
+
+Explore https://curify-ai.com
+
+#Aurora #WinterScenes #VisualInspiration #VisualProduction #Curify
+
+### V29 · One run beneath a dancing sky
+
+[Local video](../../social_media_virals/2026-12-03/KhTe7GuDxaD83uNX.mp4) · 7.48s · 720 × 1280 · 9:16
+
+**Caption:**
+
+A quiet slope, two riders, and ribbons of green and violet overhead. Sometimes the sky steals the whole scene.
+
+A little visual inspiration. Want to bring your own images to life or create a consistent video series for your brand or destination? Curify offers AI video and visual production in batches.
+
+Explore https://curify-ai.com
+
+#Aurora #WinterScenes #VisualInspiration #VisualProduction #Curify
