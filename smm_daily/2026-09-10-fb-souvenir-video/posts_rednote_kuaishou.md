@@ -21,7 +21,7 @@
 | 日常入天宫 / 梦境纪念 | [S10 · 三个人，怎么做了同一个梦？](../../cultural_videos/2026-11-26-everyday-to-heaven/shared-dream-v4.mp4) · [文案](#s10-heaven) | 已提交定时发布，审核中 | 已提交定时发布，审核中 | 本次未安排 | 定时发布中 | 2026-11-27 18:00 北京时间 · 小红书／快手／抖音 |
 | 古画动起来 / 文化影像 | [S11 · 羽扇轻摇，画中人走出来了](../../social_media_virals/2026-11-26/rednote-6b06d597000000002b0059e1/painting-brought-to-life-clean.mp4) · [文案](#s11-painting) | 本地待发布，未预约、未发布 | 本地待发布，未预约、未发布 | 本次未安排 | 本次未安排 | 待定 · 接 S10 |
 | 3D知识动画 | [K1 · 肚肚闹情绪](../../drama_animation/tummy-feelings-30s-clean.mp4) · [文案](#k1--肚肚闹情绪) | 本地待发布，未预约、未发布 | 本地待发布，未预约、未发布 | **未发布**（10-23 确认；排期未提供） | ✅ **已发布**（10-25 确认；日期／链接未提供） | 待定 · 接 S11 |
-| 网球教学 / 3D动作拆解 | [T1 · 分腿垫步 V3](#t1-tennis-split-step) | 待排期 | 待排期 | 未安排 | 未安排 | 待定 · 接 K1 |
+| 网球教学 / 3D动作拆解 | [T1 · 分腿垫步 V8](#t1-tennis-split-step) | 待排期 | 待排期 | 未安排 | 未安排 | 待定 · 接 K1 |
 | 网球教学 / 实拍参考 | [T2 · 180 km/h 接发挑战 · 至 Level 3](#t2-tennis-level-3) | 待排期 | 待排期 | 未安排 | 未安排 | 待定 · 接 T1 |
 | 工艺品制作 | [《瑞羊纳福》珍珠画](../../ecommerce_ad_videos/ruiyang-pearl-painting/ruiyang-pearl-painting-v3.mp4) | 待发布 | 待发布 | 未安排 | 未安排 | 未排期 |
 | 旅行纪念 | [S1 · 海边散步 · Coastal Walk](../../drama_animation/coastal-walk-10s-cropped.mp4) | 已加入待发布队列，未预约、未发布（11-02） | 本次未安排 | 本次未安排 | 本次未安排 | 未指定 |
@@ -1153,9 +1153,15 @@ Excerpted and mixed.
 
 <a id="t1-tennis-split-step"></a>
 
-### T1 · 分腿垫步 V3
+### T1 · 分腿垫步 V8
 
-[本地审看视频](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v3-across-net.mp4) · 15.0 秒 · 1080 × 1920。短实拍接隔网机位 3D 演示，拆解起跳、落地和第一步。
+[本地发布素材](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v8-cta.mp4) · 15.0 秒 · 1080 × 1920。真人与 3D 同速对照，接蓝色硬地上的慢放拆解和原速复盘。
+
+**发布文案**
+
+接发总慢半拍？先慢放看清什么时候轻垫、落地和蹬出，再用原速跟一遍。
+
+我们做动作捕捉和教学动画。
 
 <a id="t2-tennis-level-3"></a>
 

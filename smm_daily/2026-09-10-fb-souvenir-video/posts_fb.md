@@ -19,7 +19,7 @@
 | [S10 · Different Doors, the Same Dream](../../cultural_videos/2026-11-26-everyday-to-heaven/shared-dream-v4.mp4) · [Caption](#s10-heaven) | Scheduled · @curify_ai | Local queue; not scheduled / not published | [Scheduled · YouTube Shorts](https://youtube.com/shorts/_Fr4Gzf8jXI) | Scheduled · Douyin | 2026-11-27 18:00 Beijing time · Instagram / YouTube / Douyin |
 | [S11 · When a Painting Comes to Life](../../social_media_virals/2026-11-26/rednote-6b06d597000000002b0059e1/painting-brought-to-life-clean.mp4) · [Caption](#s11-painting) | Local queue; not scheduled / not published | Local queue; not scheduled / not published | Not assigned | Not assigned | Unassigned · after S10 |
 | [K1 · Tummy Feelings](../../drama_animation/tummy-feelings-30s-clean.mp4) · [Caption](#k1--tummy-feelings) | Local queue; not scheduled / not published | Local queue; not scheduled / not published | Not recorded | Not recorded | Unassigned · after S11 |
-| [T1 · Tennis Split Step · V3](#t1-tennis-split-step) | Queued · date unassigned | Queued · date unassigned | Not assigned | Not assigned | Unassigned · after K1 |
+| [T1 · Tennis Split Step · V8](#t1-tennis-split-step) | Queued · date unassigned | Queued · date unassigned | Not assigned | Not assigned | Unassigned · after K1 |
 | [T2 · Tennis Serve Return · Through Level 3](#t2-tennis-level-3) | Queued · date unassigned | Queued · date unassigned | Not assigned | Not assigned | Unassigned · after T1 |
 | [Pearl painting · 瑞羊纳福](../../ecommerce_ad_videos/ruiyang-pearl-painting/ruiyang-pearl-painting-v3.mp4) | Not requested | Queued / unpublished | Not recorded | Not recorded | Not scheduled |
 | [S1 · Coastal Walk](../../drama_animation/coastal-walk-10s-cropped.mp4) | Not requested | Queued / draft; not scheduled / not published | Not recorded | Not recorded | Not specified |
@@ -1058,9 +1058,15 @@ Explore: https://curify-ai.com
 
 <a id="t1-tennis-split-step"></a>
 
-### T1 · Tennis Split Step · V3
+### T1 · Tennis Split Step · V8
 
-[Local review video](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v3-across-net.mp4) · 15.0s · 1080 × 1920. A short live-action reference leads into an across-the-net 3D breakdown of the hop, landing and first step.
+[Local V8 publish asset](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v8-cta.mp4) · 15.0s · 1080 × 1920. Live-action and 3D comparison, a slow-motion split-step breakdown and a full-speed replay on a blue hard court.
+
+**Post copy**
+
+Always a half-step late on the return? Watch the split step in slow motion, then at full speed. See when to hop, land and push off.
+
+We provide motion capture and create instructional animation.
 
 <a id="t2-tennis-level-3"></a>
 

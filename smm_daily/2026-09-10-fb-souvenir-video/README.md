@@ -35,4 +35,4 @@
 
 - 2026-12-01 · K1《肚肚闹情绪》：30 秒儿童 3D 科普动画。接在 S11 后加入 Facebook、Instagram、小红书和快手的本地待发布序列，日期待定。[无水印视频](../../drama_animation/tummy-feelings-30s-clean.mp4) · [英文文案](posts_fb.md#k1--tummy-feelings) · [中文文案](posts_rednote_kuaishou.md#k1--肚肚闹情绪)。
 
-- 2026-12-02 · 网球教学候选接在 K1 后，顺序为 T1 → T2。T1 [《分腿垫步》V3 隔网机位版](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v3-across-net.mp4) 15 秒，T2 [《180 km/h 接发挑战》从片头到 Level 3](../../drama_animation/2026-12-02-tennis-tutorial/tennis-serve-original-through-level-3.mp4) 16.3 秒。用户确认两条均可进入排期，平台和日期待定。[中文队列](posts_rednote_kuaishou.md#tennis-queue-20261202) · [English queue](posts_fb.md#tennis-queue-20261202)。
+- 2026-12-02 · 网球教学候选接在 K1 后，顺序为 T1 → T2。T1 [《分腿垫步》V8 蓝色硬地版](../../drama_animation/2026-12-02-tennis-tutorial/tennis-split-step-15s-v8-cta.mp4) 15 秒，T2 [《180 km/h 接发挑战》从片头到 Level 3](../../drama_animation/2026-12-02-tennis-tutorial/tennis-serve-original-through-level-3.mp4) 16.3 秒。用户确认两条均可进入排期，平台和日期待定。[中文队列](posts_rednote_kuaishou.md#tennis-queue-20261202) · [English queue](posts_fb.md#tennis-queue-20261202)。
