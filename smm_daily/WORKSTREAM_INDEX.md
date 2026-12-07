@@ -10,6 +10,7 @@
 | Souvenir Video | [中文](2026-09-10-fb-souvenir-video/posts_rednote_kuaishou.md) | [英文](2026-09-10-fb-souvenir-video/posts_fb.md) |
 | E-commerce | [中文](2026-09-01-ecommerce/posts_rednote_kuaishou.md) | [英文](2026-09-01-ecommerce/posts_fb.md) |
 | Use Case | [中文](2026-11-08-use-case-series/posts_rednote_kuaishou.md) | [英文](2026-11-08-use-case-series/posts_instagram_facebook.md) |
+| ASL in Motion | — | [English](asl/posts_en.md) |
 
 | 渠道 | 发布方式 | 当前范围 |
 |---|---|---|
