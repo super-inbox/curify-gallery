@@ -131,7 +131,7 @@ E/F/G/H 的案例全部是**自有原创、当场生成、无第三方 IP、无�
 新的 **E 是 PSD 分层文件制作**，用的是文件夹里本来就有的两张分层图（`E1-`／`E2-`），
 属于 A–D 那一类"交付文件"的服务，放在 D 后面顺理成章。
 
-修图这条线此前**没有定过价**（`2026-09-01-retouching/posts_rednote.md` 第 4 篇把报价单留成了 `¥__`，
+修图这条线此前**没有定过价**（`retouching/posts_rednote.md` 第 4 篇把报价单留成了 `¥__`，
 理由是编数字会被评论区拆穿）。现在定了，那篇可以发了。
 
 ⛔ 沿用红线：**`¥30/张 → ¥5/张`、`100 张/天 → 3,000 张/天`、`验收率 95%` 这三组数字一律不外发。**
@@ -209,7 +209,7 @@ E/F/G/H 的案例全部是**自有原创、当场生成、无第三方 IP、无�
 - **白标**：可不出现我们任何信息，客人只看到你的交付
 
 配图（**五套自有案例，当场生成，无客片**）：
-`smm_daily/2026-09-01-retouching/demos/retouch-children-demo-09-10/_sheet-children.jpg`（儿童）、
+`smm_daily/retouching/demos/retouch-children-demo-09-10/_sheet-children.jpg`（儿童）、
 `retouch-portrait-demo-09-10/_sheet-portrait.jpg`（人像／商业）、
 `retouch-kyoto-demo-09-10/_sheet-kyoto.jpg`（和服）、
 `retouch-dubai-demo-09-10/_sheet-dubai.jpg`（中东）、
@@ -236,7 +236,7 @@ E/F/G/H 的案例全部是**自有原创、当场生成、无第三方 IP、无�
 
 配图/样片（**现成的 29 条品类视频＋变体图，全部自有**）：
 `ecommerce_workflow/` 珠宝／美妆／服饰／家居／食品各有成片；
-`smm_daily/2026-09-01-ecommerce/demos/ad-variants-demo-09-10/_one-to-nine.jpg`（一张商品图 → 九个投放变体）。
+`smm_daily/ecommerce/demos/ad-variants-demo-09-10/_one-to-nine.jpg`（一张商品图 → 九个投放变体）。
 
 > **卖点一句话**：一张商品照进去，一整套上架素材出来 —— 不是一张 AI 图。
 

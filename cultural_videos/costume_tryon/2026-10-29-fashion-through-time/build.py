@@ -4,7 +4,7 @@ import json,subprocess,sys
 from PIL import Image,ImageDraw,ImageFont
 R=Path(__file__).resolve().parent
 G=R.parents[2]
-D=G/'smm_daily/2026-09-10-fb-souvenir-video/2026-10-29-fashion-through-time'
+D=G/'smm_daily/fb-souvenir-video/2026-10-29-fashion-through-time'
 W=R/'edit';W.mkdir(exist_ok=True)
 EN='/System/Library/Fonts/Supplemental/Georgia.ttf'
 SANS='/System/Library/Fonts/Supplemental/Arial.ttf'

@@ -14,4 +14,4 @@ Music is the user-selected reference audio from https://www.douyin.com/video/769
 Project archive: `/Users/qqwjq/agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-22-shanghai-wukang-building-souvenir-video-test/outputs/fashion-autumn-v03/`.
 The two working video files were moved into this gallery folder; the project archive is retained.
 
-Publication: destination-souvenir sequence #6, after Tengwang Pavilion preview. FB uses watermarked; Rednote uses clean. Local queue only, not scheduled or published. Copy/status lives in `smm_daily/2026-09-10-fb-souvenir-video/posts_fb.md` and `posts_rednote_kuaishou.md`.
+Publication: destination-souvenir sequence #6, after Tengwang Pavilion preview. FB uses watermarked; Rednote uses clean. Local queue only, not scheduled or published. Copy/status lives in `smm_daily/fb-souvenir-video/posts_fb.md` and `posts_rednote_kuaishou.md`.

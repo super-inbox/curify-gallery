@@ -26,9 +26,9 @@ The shipped, user-facing versions of these capabilities live on the product:
 | **Content Search · Kids** | Search query → generated result | Kid-facing how-to card set | Query → generation | [🖼️ Poster](content-search-explainer/curify-query-kids-poster.jpg) · `curify-query-kids.mp4` |
 | **Content Search · Music** | Search query → generated result | Music-genre era infographic | Query → generation | [🖼️ Poster](content-search-explainer/curify-query-music-poster.jpg) · `curify-query-music.mp4` |
 | **Content Search · World Cup** | Search query → generated result | Player comparison card — ⚠️ **see clearance note below** | Query → generation | [🖼️ Poster](content-search-explainer/curify-query-WC-poster.jpg) · `curify-query-WC.mp4` |
-| **SMM · E-commerce** | Ad videos, teardown stills, workflow demos | Seller-side demand: apparel, accessories, hard goods | FB groups · 小红书 / 快手 | [FB](smm_daily/2026-09-01-ecommerce/posts_fb.md) · [小红书/快手](smm_daily/2026-09-01-ecommerce/posts_rednote_kuaishou.md) · [README](smm_daily/2026-09-01-ecommerce/README.md) |
-| **SMM · Retouching** | Before/after sheets, method cards | Studio-side: wedding, portrait, children, real estate | FB groups · 小红书 | [FB](smm_daily/2026-09-01-retouching/posts_fb.md) · [小红书](smm_daily/2026-09-01-retouching/posts_rednote.md) |
-| **SMM · Souvenir Video** | Destination films (Bali, Dubai, Granada, Kyoto, 滕王阁) | Travel keepsake sold as a photo-package add-on | FB groups · 小红书 / 快手 | [FB](smm_daily/2026-09-10-fb-souvenir-video/posts_fb.md) · [小红书/快手](smm_daily/2026-09-10-fb-souvenir-video/posts_rednote_kuaishou.md) · [README](smm_daily/2026-09-10-fb-souvenir-video/README.md) |
+| **SMM · E-commerce** | Ad videos, teardown stills, workflow demos | Seller-side demand: apparel, accessories, hard goods | FB groups · 小红书 / 快手 | [FB](smm_daily/ecommerce/posts_fb.md) · [小红书/快手](smm_daily/ecommerce/posts_rednote_kuaishou.md) · [README](smm_daily/ecommerce/README.md) |
+| **SMM · Retouching** | Before/after sheets, method cards | Studio-side: wedding, portrait, children, real estate | FB groups · 小红书 | [FB](smm_daily/retouching/posts_fb.md) · [小红书](smm_daily/retouching/posts_rednote.md) |
+| **SMM · Souvenir Video** | Destination films (Bali, Dubai, Granada, Kyoto, 滕王阁) | Travel keepsake sold as a photo-package add-on | FB groups · 小红书 / 快手 | [FB](smm_daily/fb-souvenir-video/posts_fb.md) · [小红书/快手](smm_daily/fb-souvenir-video/posts_rednote_kuaishou.md) · [README](smm_daily/fb-souvenir-video/README.md) |
 | **Museum Intro**         | Script + reference images         | Cultural introduction video           | ComfyUI workflow    | [▶️ Video](museum_intro/outputs/museum_intro.mp4) |
 | **Car Ad**               | Car images + text prompt          | Automotive ad creative                | VideoGen model      | [▶️ Video](ad_videos/cars/outputs/car_ad.mp4) |
 | **Popmart Ad**           | POPMART character images + script | Brand promo video                     | Python montage      | [▶️ Video](ad_videos/popmart/outputs/popmart_ad.mp4) |
@@ -56,7 +56,7 @@ local; the poster is a frame from each and is checked in, so the preview resolve
 - The music infographic shows small streaming-platform icons; low risk, but it is a
   third-party mark in frame.
 - Per-asset clearance for the e-commerce set lives in
-  [`smm_daily/2026-09-01-ecommerce/index.json`](smm_daily/2026-09-01-ecommerce/index.json).
+  [`smm_daily/ecommerce/index.json`](smm_daily/ecommerce/index.json).
 
 ⚠️ **The nine rows below this note are stale** — `museum_intro/`, `ad_videos/cars/`,
 `effects/` and `product_demos/` do not exist in the repo, so those links 404. Left in place

@@ -10,8 +10,8 @@
 
 ## 发布素材
 
-英文文案和发布序列见 ../../smm_daily/2026-09-01-ecommerce/posts_fb.md 的 E-WOMENSWEAR。
-中文文案和发布序列见 ../../smm_daily/2026-09-01-ecommerce/posts_rednote_kuaishou.md 的 C15。
+英文文案和发布序列见 ../../smm_daily/ecommerce/posts_fb.md 的 E-WOMENSWEAR。
+中文文案和发布序列见 ../../smm_daily/ecommerce/posts_rednote_kuaishou.md 的 C15。
 状态为本地待发布，发布日期和帖子链接待回填。
 音乐沿用项目样片音轨，项目记录中尚未附该音乐的社媒商用授权凭据。
 

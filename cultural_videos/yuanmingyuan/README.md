@@ -10,4 +10,4 @@ Three five-second views move from photographs of the ruins to illustrative recon
 
 Adapted photograph portions use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The reconstruction stills were provided as references from a [RedNote post](https://www.xiaohongshu.com/explore/6ae89b22000000002c019eb6). The film labels them as illustrative reconstructions. Their original production and provenance are unverified.
 
-[English publication draft](../../smm_daily/2026-09-10-fb-souvenir-video/posts_fb.md#yuanmingyuan-then-and-now-20261107) · [中文发布文案](../../smm_daily/2026-09-10-fb-souvenir-video/posts_rednote_kuaishou.md#yuanmingyuan-then-and-now-20261107)
+[English publication draft](../../smm_daily/fb-souvenir-video/posts_fb.md#yuanmingyuan-then-and-now-20261107) · [中文发布文案](../../smm_daily/fb-souvenir-video/posts_rednote_kuaishou.md#yuanmingyuan-then-and-now-20261107)

@@ -4,7 +4,7 @@
 
 - [对照视频](source-vs-white-model-v14.mp4)
 - [封面](cover-v14.jpg)
-- [Souvenir Video 文案与状态](../../smm_daily/2026-09-10-fb-souvenir-video/README.md)
+- [Souvenir Video 文案与状态](../../smm_daily/fb-souvenir-video/README.md)
 - [媒体验证](technical-validation.json) · [帧映射](frame-map.json)
 
 来源：项目所提供配对参考视频的原片区域；白模由本地Blender工作流生成。未将第三方生成的参考白模作为自身输出。保留源片既有角标；原片对外展示授权未另行核实。本轮仅保存本地素材及文案草稿，未发布。整体视觉验收未通过。

@@ -2,13 +2,15 @@
 
 所有平台的发布文案统一使用最多 4 个 hashtag，标题和正文合计。跨平台可共用同一套标签。
 
+系列目录使用固定名称，后续月度内容可放在各系列的 `YYYY-MM/` 子目录。
+
 各系列顶部的 Publication Schedule / Sequence Table 是发布状态的唯一记录。以条目和平台为单位记录计划时间、后台状态和可用的作品链接。
 
 | 系列 | 中文发布表 | 英文发布表 |
 |---|---|---|
-| Retouching | [中文](2026-09-01-retouching/posts_rednote.md) | [英文](2026-09-01-retouching/posts_fb.md) |
-| Souvenir Video | [中文](2026-09-10-fb-souvenir-video/posts_rednote_kuaishou.md) | [英文](2026-09-10-fb-souvenir-video/posts_fb.md) |
-| E-commerce | [中文](2026-09-01-ecommerce/posts_rednote_kuaishou.md) | [英文](2026-09-01-ecommerce/posts_fb.md) |
+| Retouching | [中文](retouching/posts_rednote.md) | [英文](retouching/posts_fb.md) |
+| Souvenir Video | [中文](fb-souvenir-video/posts_rednote_kuaishou.md) | [英文](fb-souvenir-video/posts_fb.md) |
+| E-commerce | [中文](ecommerce/posts_rednote_kuaishou.md) | [英文](ecommerce/posts_fb.md) |
 | Use Case | [中文](2026-11-08-use-case-series/posts_rednote_kuaishou.md) | [英文](2026-11-08-use-case-series/posts_instagram_facebook.md) |
 | ASL in Motion | — | [English](asl/posts_en.md) |
 
