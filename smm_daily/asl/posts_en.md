@@ -15,13 +15,13 @@ Upload `asl/sign-in-motion.mp4` from your local Curify Gallery checkout.
 ### LinkedIn
 
 ```text
-Curify is the AI team behind other AI teams. We build visual production workflows for teams that need to meet a measurable quality bar. For teams working with American Sign Language video, that means producing a timed English subtitle draft that a fluent ASL reviewer can check and edit.
+At Curify, we ship AI tools that help people learn and create. Our American Sign Language (ASL) video translator helps creators and educators turn signed footage into English subtitle drafts that a fluent ASL signer can review and edit.
 
 The translation model reads the original video and returns English phrases with timestamps. We use RTMPose to track the signer’s hands, face, and upper body frame by frame for visual review. We’re also testing translation from pose sequences and have compared the two approaches on 271 clips from the FLEURS-ASL benchmark.
 
 Here’s one example. A signer explains what covers the Moon’s surface and what its outer layer is called. The English draft captures the rock and dust and names the crust. The video shows each phrase alongside the corresponding signing.
 
-If your team works with ASL video and wants to test this workflow on footage you can share, DM me.
+If your team works with ASL video and wants to test this workflow on a clip you can share, DM me. You can also try the translator at https://www.curify-ai.com/tools/asl-video-translator.
 
 Footage from FLEURS-ASL (Garrett Tanzer / Google), edited with motion overlays and timed English captions. This edit is shared under CC BY-SA 4.0.
 https://aclanthology.org/2025.naacl-long.314/
