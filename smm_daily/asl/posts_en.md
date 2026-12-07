@@ -10,7 +10,7 @@
 
 ## Sign in Motion · December 7, 2026
 
-[Upload video](2026-12-07-sign-in-motion/sign-in-motion.mp4) · [Cover image](2026-12-07-sign-in-motion/sign-in-motion-cover.jpg)
+Upload `asl/sign-in-motion.mp4` from your local Curify Gallery checkout.
 
 ### LinkedIn
 
