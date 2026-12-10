@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Sign in Motion | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | [Ready](#facebook) | [Ready](#linkedin) | [Ready](#x) | — | — |
 | Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Published Dec 10](https://medium.com/@qqwjq9916/a-better-asl-translation-score-hid-a-weakness-on-short-clips-67b788a98b57) | — |
-| Five Parameters study card | — | [Ready](#facebook--the-five-parameters) | — | — | — | — |
+| Five Parameters study card | [Scheduled Dec 11, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717517385829338399) | [Ready](#facebook--the-five-parameters) | — | — | — | — |
 | BROTHER and SISTER study card | — | [Ready](#facebook--brother-and-sister) | — | — | — | — |
 | ASL study note | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
 
@@ -157,6 +157,24 @@ Try watching a clip twice. On the first pass, look at where the hands are. On th
 The card is AI-generated. Check the illustration against a lesson by a fluent ASL signer. What detail do you find easiest to miss when you watch at full speed?
 
 https://www.curify-ai.com/nano-template/asl-sign-language-tutorial-infographic?asl_topic_info=five+parameters+of+asl
+```
+
+### TikTok · The five parameters
+
+[Existing Five Parameters card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-five-parameters-of-asl.jpg). Single-photo post with the AI-generated label enabled.
+
+**Title**
+
+The Five Parameters of ASL
+
+```text
+How many details can you notice in one ASL sign?
+
+Watch a short lesson twice. First, look at where the hands are. Then follow the movement and watch the face. As you replay the clip, look for handshape, location, movement, palm orientation, and non-manual cues.
+
+This is an AI-generated study aid. Check the illustrated examples against a video lesson by a fluent ASL signer. What detail do you usually miss?
+
+#ASL #SignLanguage #ASLLearning
 ```
 
 ### Facebook · BROTHER and SISTER
