@@ -4,11 +4,11 @@
 
 | Post | TikTok | Facebook | LinkedIn | X | Medium | Substack |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sign in Motion | [Ready](#tiktok) | [Ready](#facebook) | [Ready](#linkedin) | [Ready](#x) | — | — |
-| Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Ready](#medium--article) | — |
+| Sign in Motion | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | [Ready](#facebook) | [Ready](#linkedin) | [Ready](#x) | — | — |
+| Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Sign-in pending](#medium--article) | — |
 | Five Parameters study card | — | [Ready](#facebook--the-five-parameters) | — | — | — | — |
 | BROTHER and SISTER study card | — | [Ready](#facebook--brother-and-sister) | — | — | — | — |
-| ASL study note | — | — | — | — | — | [Ready](#substack--a-study-note-from-curify) |
+| ASL study note | — | — | — | — | — | [Draft saved, audience pending](#substack--a-study-note-from-curify) |
 
 Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
 
