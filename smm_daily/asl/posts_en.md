@@ -2,31 +2,25 @@
 
 ## Publication Sequence Table
 
-| Post | Platform | Scheduled date | Status | Published link |
-| --- | --- | --- | --- | --- |
-| Sign in Motion | LinkedIn | — | Ready for manual posting | — |
-| Sign in Motion | X | — | Ready for manual posting | — |
-| Sign in Motion | Facebook | — | Ready for manual posting | — |
-| [Sign in Motion](#sign-in-motion--december-7-2026) | TikTok | — | Ready for manual posting | — |
-| [Neon benchmark](#gemini-4-neon-benchmark) | LinkedIn | — | Ready for manual posting | — |
-| [Neon benchmark](#gemini-4-neon-benchmark) | Medium | — | Ready for manual posting | — |
-| [Five parameters study card](#facebook--the-five-parameters) | Facebook | — | Ready for manual posting | — |
-| [BROTHER and SISTER study card](#facebook--brother-and-sister) | Facebook | — | Ready for manual posting | — |
-| [ASL study cards](#substack--a-study-note-from-curify) | Substack | — | Ready for manual posting | — |
+| Post | TikTok | Facebook | LinkedIn | X | Medium | Substack |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sign in Motion | [Ready](#tiktok) | [Ready](#facebook) | [Ready](#linkedin) | [Ready](#x) | — | — |
+| Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Ready](#medium--article) | — |
+| Five Parameters study card | — | [Ready](#facebook--the-five-parameters) | — | — | — | — |
+| BROTHER and SISTER study card | — | [Ready](#facebook--brother-and-sister) | — | — | — | — |
+| ASL study note | — | — | — | — | — | [Ready](#substack--a-study-note-from-curify) |
 
-## Materials and channels
+Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
 
-| Existing material | Source | Where to use it |
-| --- | --- | --- |
-| Sign in Motion | Final vertical MP4 at `asl/sign-in-motion.mp4` in the local Curify Gallery checkout. [Translator landing page](https://www.curify-ai.com/tools/asl-video-translator) · [Footage attribution](https://aclanthology.org/2025.naacl-long.314/) | TikTok leads with visible signing and the moving landmarks. LinkedIn explains the caption workflow. Facebook invites creators and educators to share a real captioning need. |
-| Gemini 4 Neon benchmark | [Original DEV article, published December 4](https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203) | LinkedIn opens with the change in the ranking on short clips. Medium develops the evaluation method and what to check next. |
-| Curify ASL flashcards and visual study aids | [Curify ASL collection](https://www.curify-ai.com/topics/asl) · [Five parameters card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-five-parameters-of-asl.jpg) · [BROTHER and SISTER card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-brother-sister-difference.jpg) | Facebook uses one card and one observation prompt per post. Substack explains how to use a card alongside fluent signing and asks readers what they would like to practice. |
+## Channels
 
-For the Curify Facebook page, treat ASL as a small test of the English learning-content format. Compare substantive comments and resource clicks across the two card posts. For TikTok, use the existing vertical video and lead the caption with the visual detail to watch.
+- Visual · TikTok
+- Text · LinkedIn, X, Medium, Substack
+- Text and visuals · Facebook
 
 ## Sign in Motion · December 7, 2026
 
-Upload `asl/sign-in-motion.mp4` from your local Curify Gallery checkout.
+Upload `asl/sign-in-motion.mp4` from your local Curify Gallery checkout. [Translator landing page](https://www.curify-ai.com/tools/asl-video-translator)
 
 ### LinkedIn
 
@@ -96,6 +90,8 @@ Editorial reference. [Google DeepMind, Putting sign language AI into users’ ha
 
 ## Gemini 4 Neon benchmark
 
+[Original DEV post, published December 4](https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203)
+
 ### LinkedIn · Engineering post
 
 ```text
@@ -138,6 +134,8 @@ For the next review, we want fluent ASL signers to compare drafts with the sourc
 [Read the original DEV engineering note, including the full comparison and its limits.](https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203)
 
 ## ASL flashcards and visual study aids
+
+[Curify ASL visual study collection](https://www.curify-ai.com/topics/asl)
 
 ### Facebook · The five parameters
 
