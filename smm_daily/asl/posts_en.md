@@ -133,6 +133,12 @@ For the next review, we want fluent ASL signers to compare drafts with the sourc
 
 [Read the original DEV engineering note, including the full comparison and its limits.](https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203)
 
+#### About Curify
+
+At [Curify](https://www.curify-ai.com/), we ship AI tools that help people learn and create. Our experimental [ASL Video Translator](https://www.curify-ai.com/tools/asl-video-translator) turns signed footage into English subtitle drafts that a fluent ASL signer can review and edit.
+
+Our [ASL engineering notes](https://www.curify-ai.com/blog/building-asl-video-translator) document how we inspect source footage, compare translations with references, and investigate what the models miss.
+
 ## ASL flashcards and visual study aids
 
 [Curify ASL visual study collection](https://www.curify-ai.com/topics/asl)
@@ -188,3 +194,9 @@ When I watch a sign closely, I can focus so much on the fingers that I miss wher
 We’re building Curify to help people learn and create. If you teach or study ASL, reply with a sign pair or a visual distinction you wish more resources covered. It will help us decide what to make and have reviewed next.
 
 [Browse the ASL visual study collection.](https://www.curify-ai.com/topics/asl)
+
+#### About Curify
+
+At [Curify](https://www.curify-ai.com/), we ship AI tools that help people learn and create. Our visual study cards give learners a way to review what they see in a lesson by a fluent ASL signer.
+
+For your next practice session, browse our [ASL resource guide](https://www.curify-ai.com/blog/asl-resources) for lessons, video dictionaries, and practice options. If you work with signed footage, our experimental [ASL Video Translator](https://www.curify-ai.com/tools/asl-video-translator) produces English subtitle drafts for fluent ASL review.
