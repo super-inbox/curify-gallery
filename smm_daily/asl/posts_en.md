@@ -7,7 +7,7 @@
 | Sign in Motion | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | [Ready](#facebook) | [Ready](#linkedin) | [Ready](#x) | — | — |
 | Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Published Dec 10](https://medium.com/@qqwjq9916/a-better-asl-translation-score-hid-a-weakness-on-short-clips-67b788a98b57) | — |
 | Five Parameters study card | [Scheduled Dec 11, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717517385829338399) | [Ready](#facebook--the-five-parameters) | — | — | — | — |
-| BROTHER and SISTER study card | — | [Ready](#facebook--brother-and-sister) | — | — | — | — |
+| BROTHER and SISTER study card | [Scheduled Dec 12, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717563707546471694) | [Ready](#facebook--brother-and-sister) | — | — | — | — |
 | ASL study note | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
 
 Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
@@ -191,6 +191,24 @@ We made a visual comparison card for BROTHER and SISTER. Use it as a prompt alon
 This is an AI-generated study aid. Check the example against the signing. What pair would you like to compare next?
 
 https://www.curify-ai.com/nano-template/asl-sign-language-tutorial-infographic?asl_topic_info=brother+sister+difference
+```
+
+### TikTok · BROTHER and SISTER
+
+[Existing BROTHER and SISTER comparison card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-brother-sister-difference.jpg). Single-photo post with the AI-generated label enabled.
+
+**Title**
+
+ASL: BROTHER and SISTER
+
+```text
+When two ASL signs look similar, where would you look first?
+
+Watch a fluent ASL signer demonstrate BROTHER and SISTER. Notice where each sign starts, then replay the clip and follow the movement.
+
+This AI-generated card is a visual study aid. Check the illustrated examples against a video lesson by a fluent ASL signer. What pair would you like to compare next?
+
+#ASL #SignLanguage #ASLLearning
 ```
 
 ### Substack · A study note from Curify
