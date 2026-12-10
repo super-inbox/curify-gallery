@@ -5,10 +5,10 @@
 | Post | TikTok | Facebook | LinkedIn | X | Medium | Substack |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sign in Motion | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | [Ready](#facebook) | [Ready](#linkedin) | [Ready](#x) | — | — |
-| Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Sign-in pending](#medium--article) | — |
+| Gemini 4 Neon benchmark | — | — | [Ready](#linkedin--engineering-post) | — | [Published Dec 10](https://medium.com/@qqwjq9916/a-better-asl-translation-score-hid-a-weakness-on-short-clips-67b788a98b57) | — |
 | Five Parameters study card | — | [Ready](#facebook--the-five-parameters) | — | — | — | — |
 | BROTHER and SISTER study card | — | [Ready](#facebook--brother-and-sister) | — | — | — | — |
-| ASL study note | — | — | — | — | — | [Draft saved, audience pending](#substack--a-study-note-from-curify) |
+| ASL study note | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
 
 Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
 
