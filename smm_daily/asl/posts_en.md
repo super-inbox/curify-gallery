@@ -7,6 +7,22 @@
 | Sign in Motion | LinkedIn | — | Ready for manual posting | — |
 | Sign in Motion | X | — | Ready for manual posting | — |
 | Sign in Motion | Facebook | — | Ready for manual posting | — |
+| [Sign in Motion](#sign-in-motion--december-7-2026) | TikTok | — | Ready for manual posting | — |
+| [Neon benchmark](#gemini-4-neon-benchmark) | LinkedIn | — | Ready for manual posting | — |
+| [Neon benchmark](#gemini-4-neon-benchmark) | Medium | — | Ready for manual posting | — |
+| [Five parameters study card](#facebook--the-five-parameters) | Facebook | — | Ready for manual posting | — |
+| [BROTHER and SISTER study card](#facebook--brother-and-sister) | Facebook | — | Ready for manual posting | — |
+| [ASL study cards](#substack--a-study-note-from-curify) | Substack | — | Ready for manual posting | — |
+
+## Materials and channels
+
+| Existing material | Source | Where to use it |
+| --- | --- | --- |
+| Sign in Motion | Final vertical MP4 at `asl/sign-in-motion.mp4` in the local Curify Gallery checkout. [Translator landing page](https://www.curify-ai.com/tools/asl-video-translator) · [Footage attribution](https://aclanthology.org/2025.naacl-long.314/) | TikTok leads with visible signing and the moving landmarks. LinkedIn explains the caption workflow. Facebook invites creators and educators to share a real captioning need. |
+| Gemini 4 Neon benchmark | [Original DEV article, published December 4](https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203) | LinkedIn opens with the change in the ranking on short clips. Medium develops the evaluation method and what to check next. |
+| Curify ASL flashcards and visual study aids | [Curify ASL collection](https://www.curify-ai.com/topics/asl) · [Five parameters card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-five-parameters-of-asl.jpg) · [BROTHER and SISTER card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-brother-sister-difference.jpg) | Facebook uses one card and one observation prompt per post. Substack explains how to use a card alongside fluent signing and asks readers what they would like to practice. |
+
+For the Curify Facebook page, treat ASL as a small test of the English learning-content format. Compare substantive comments and resource clicks across the two card posts. For TikTok, use the existing vertical video and lead the caption with the visual detail to watch.
 
 ## Sign in Motion · December 7, 2026
 
@@ -54,6 +70,20 @@ https://aclanthology.org/2025.naacl-long.314/
 https://creativecommons.org/licenses/by-sa/4.0/
 ```
 
+### TikTok
+
+Use the existing vertical cut. Suggested cover text is **Watch ASL become English captions**. The profile link can point to the [ASL Video Translator](https://www.curify-ai.com/tools/asl-video-translator).
+
+```text
+Watch the hands and face as the English captions appear. This signer is describing the Moon’s surface. The colored points follow the movement, and the draft subtitles appear phrase by phrase.
+
+One Curify research example. Footage from FLEURS-ASL (Garrett Tanzer / Google). Edited with landmarks and captions, CC BY-SA 4.0.
+https://aclanthology.org/2025.naacl-long.314/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+#ASL #SignLanguage #Accessibility
+```
+
 ### Video description
 
 A signer in a dark shirt describes the Moon’s surface in American Sign Language. Colored points trace the hands, face, and upper body. Three English captions describe the rock and dust on the Moon’s surface and name its outer layer, the crust. A bass and light drum loop plays throughout.
@@ -63,3 +93,100 @@ A signer in a dark shirt describes the Moon’s surface in American Sign Languag
 The edited excerpt is from FLEURS-ASL, Garrett Tanzer / Google. The edit adds the Curify mark, RTMPose landmark overlays, timed English output from a recorded Curify NEON benchmark run, and a bass and light drum loop. The edited video is shared under CC BY-SA 4.0. [FLEURS-ASL](https://aclanthology.org/2025.naacl-long.314/) · [License](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Editorial reference. [Google DeepMind, Putting sign language AI into users’ hands](https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/)
+
+## Gemini 4 Neon benchmark
+
+### LinkedIn · Engineering post
+
+```text
+Our ASL benchmark changed leaders when we looked at the shortest clips.
+
+We compared Gemini 4 Neon and our Uni-Sign configurations on the same 271 FLEURS-ASL clips. Neon scored 36.56 BLEURT overall, ahead of our U2 configuration at 31.66. On the 58 clips of ten seconds or less, U2 scored 35.08 and Neon scored 29.22.
+
+The case review made the ranking change worth investigating. In one clip, the draft recovered Bob Dylan and the Swedish Academy but changed what happened between them. For a team reviewing subtitles, that changes the story even when several key terms survive.
+
+We’re using the results to decide which clips to review with fluent ASL signers. The checks we want are concrete. Who did what? What was left out? Does each caption line up with the signing? These are exploratory text scores on the portion of our queue we completed.
+
+I’d like to hear how other teams test short signed clips. Here’s the full engineering write-up.
+https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203
+```
+
+### Medium · Article
+
+**Title**
+
+A better ASL translation score hid a weakness on short clips
+
+**Subtitle**
+
+What we learned by comparing Gemini 4 Neon and Uni-Sign on the same 271 signed clips
+
+At Curify, we’re working on timed English drafts for people who caption American Sign Language video. When we evaluated Gemini 4 Neon, we wanted to know where it would make the review easier and which clips would still need the most attention.
+
+We paired Neon’s results with saved Uni-Sign predictions on the same 271 clips from our FLEURS-ASL evaluation queue. Neon read the original video at 8 FPS in this run. The Uni-Sign configurations translated from pose data. Input representations and output limits differed, so the results describe the pipelines as tested. The run stopped at the budget limit with 252 clips in our queue still unattempted.
+
+### The ranking changed on clips of ten seconds or less
+
+On the completed subset, Neon scored 36.56 on our BLEURT reporting scale and our Uni-Sign U2 configuration scored 31.66. On the 58 shortest clips, Neon scored 29.22 and U2 scored 35.08. These are text similarity scores. We use the short-clip result to select cases for review, where we can look at signing speed, context and clip boundaries together.
+
+### What a subtitle reviewer can check
+
+In one example, the model found the names Bob Dylan and the Swedish Academy. The reference described a failed attempt to reach the winner. The generated English described turmoil within the committee. A reviewer needs to check the relationship between those entities and what actually happened.
+
+For the next review, we want fluent ASL signers to compare drafts with the source footage, with the model names hidden. We’ll record whether the draft kept the action, relationships, names, numbers and negation, whether it added or dropped information, and where the caption lands in the video. That gives us specific errors to work on and a way to check whether a change fixes them.
+
+[Read the original DEV engineering note, including the full comparison and its limits.](https://dev.to/jianqiang_wang_06b88ac60c/gemini-4-neon-improved-our-asl-text-scores-the-short-clips-still-lost-3203)
+
+## ASL flashcards and visual study aids
+
+### Facebook · The five parameters
+
+**Asset**
+
+[Existing Five Parameters card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-five-parameters-of-asl.jpg)
+
+```text
+How many details can you notice in a single ASL sign?
+
+Try watching a clip twice. On the first pass, look at where the hands are. On the second, follow the movement and watch the face and body. Curify’s five-parameters study card gives you five things to look for as you replay the clip. Try handshape, location, movement, palm orientation and facial or body cues.
+
+The card is AI-generated. Check the illustration against a lesson by a fluent ASL signer. What detail do you find easiest to miss when you watch at full speed?
+
+https://www.curify-ai.com/nano-template/asl-sign-language-tutorial-infographic?asl_topic_info=five+parameters+of+asl
+```
+
+### Facebook · BROTHER and SISTER
+
+**Asset**
+
+[Existing BROTHER and SISTER comparison card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-brother-sister-difference.jpg)
+
+```text
+When two signs look similar, where would you look first?
+
+We made a visual comparison card for BROTHER and SISTER. Use it as a prompt alongside an ASL lesson from a fluent signer. Watch where each sign starts, follow the movement, and see which detail helps you tell them apart.
+
+This is an AI-generated study aid. Check the example against the signing. What pair would you like to compare next?
+
+https://www.curify-ai.com/nano-template/asl-sign-language-tutorial-infographic?asl_topic_info=brother+sister+difference
+```
+
+### Substack · A study note from Curify
+
+**Subject**
+
+What to watch when two ASL signs look similar
+
+**Preview text**
+
+A two-pass practice activity with Curify’s visual study cards.
+
+When I watch a sign closely, I can focus so much on the fingers that I miss where the hand started or what the signer did with their face. That’s one reason we’ve been exploring visual study cards at Curify. A card can give you one detail to watch for the next time a sign comes by at full speed.
+
+**Try two passes.** Start with a short video lesson by a fluent ASL signer. Watch it once for the meaning. Then pick one feature from our [five-parameters card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-five-parameters-of-asl.jpg) and watch the same moment again. If you choose location, write down where the hand begins. If you choose movement, write down what path it takes. Watch the whole clip once more to put the detail back in context.
+
+**Then compare two signs.** Our [BROTHER and SISTER card](https://cdn.curify-ai.com/images/nano_insp/template-asl-sign-language-tutorial-infographic-brother-sister-difference.jpg) gives you a pair to look up in a lesson. See whether you can describe one visible difference in your own words. These cards are AI-generated illustrations. Use the lesson to check form, movement and context.
+
+We’re building Curify to help people learn and create. If you teach or study ASL, reply with a sign pair or a visual distinction you wish more resources covered. It will help us decide what to make and have reviewed next.
+
+[Browse the ASL visual study collection.](https://www.curify-ai.com/topics/asl)
