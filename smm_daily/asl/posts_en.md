@@ -9,6 +9,7 @@
 | Five Parameters study card | [Scheduled Dec 11, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717517385829338399) | [Ready](#facebook--the-five-parameters) | — | — | — | — |
 | BROTHER and SISTER study card | [Scheduled Dec 12, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717563707546471694) | [Ready](#facebook--brother-and-sister) | — | — | — | — |
 | ASL study note | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
+| Sign in Motion · Full voiceover cut | [Ready](#tiktok--full-voiceover-cut) | — | — | — | — | — |
 
 Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
 
@@ -76,6 +77,38 @@ https://aclanthology.org/2025.naacl-long.314/
 https://creativecommons.org/licenses/by-sa/4.0/
 
 #ASL #SignLanguage #Accessibility
+```
+
+### TikTok · Full voiceover cut
+
+**Cover text**
+
+Need to caption an ASL video?
+
+Use the local `sign-in-motion-full-voiceover.mp4` export. The profile link or ad button can point to the [ASL Video Translator](https://www.curify-ai.com/tools/asl-video-translator).
+
+**Post caption**
+
+```text
+Need to caption an ASL video? Curify turns signing into a timed English subtitle draft you can review. Watch the English appear phrase by phrase as a signer describes the Moon’s surface. Have a clip of your own? Try the Curify ASL Video Translator.
+
+Footage from FLEURS-ASL (Garrett Tanzer / Google), edited with motion overlays, timed English captions, and synthetic narration. This edit is shared under CC BY-SA 4.0.
+https://aclanthology.org/2025.naacl-long.314/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+#ASL #SignLanguage #VideoCaptioning
+```
+
+**Voiceover**
+
+```text
+Need to caption an ASL video?
+
+We built Curify’s ASL Video Translator. It turns signing into a timed English subtitle draft.
+
+Watch the captions appear, phrase by phrase, as this signer describes the Moon’s surface.
+
+Have a clip of your own? Try it with Curify.
 ```
 
 ### Video description
