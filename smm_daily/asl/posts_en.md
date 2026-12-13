@@ -10,7 +10,7 @@
 | BROTHER and SISTER study card | [Scheduled Dec 12, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717563707546471694) | [Ready](#facebook--brother-and-sister) | — | — | — | — |
 | ASL study note | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
 | Sign in Motion · Full voiceover cut | [Ready](#tiktok--full-voiceover-cut) | — | — | — | — | — |
-| Christmas ASL study card | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | — | — |
+| Christmas ASL study card | [Published Dec 13](https://www.tiktok.com/@curify.ai/video/7718748336387280159) | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | — | — |
 
 Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
 
@@ -275,6 +275,8 @@ For your next practice session, browse our [ASL resource guide](https://www.curi
 
 Use the 4:5 portrait [Christmas study card](2026-12/christmas-asl.png).
 
+Published on December 13, 2026 through [@curify.ai on TikTok](https://www.tiktok.com/@curify.ai/video/7718748336387280159).
+
 **Single-image formats**
 
 | Group | Platforms |
@@ -294,10 +296,24 @@ In one ASL variant, curve the fingers and thumb of your dominant hand into a C, 
 The photo shows the C handshape. Watch the full movement in the HandSpeak dictionary.
 https://www.handspeak.com/word/390/
 
+Need English captions for an ASL video? Try the Curify ASL Video Translator.
+https://www.curify-ai.com/tools/asl-video-translator
+
 #ASL #AmericanSignLanguage #Christmas
 ```
 
-For Instagram and TikTok, point readers to the HandSpeak example in the profile link if you add it there.
+**TikTok title and caption**
+
+```text
+How to sign CHRISTMAS in ASL
+
+In one ASL variant, make a C with your dominant hand, palm facing out, and sweep it in a small arc. If you sign with your right hand, move from your own left to your right.
+
+Need English captions for an ASL video? Try the Curify ASL Video Translator.
+https://www.curify-ai.com/tools/asl-video-translator
+
+#ASL #AmericanSignLanguage #Christmas
+```
 
 **Image alt text**
 
