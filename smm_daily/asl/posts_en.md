@@ -291,7 +291,7 @@ How do you sign CHRISTMAS in American Sign Language?
 
 In one ASL variant, curve the fingers and thumb of your dominant hand into a C, leaving a gap between them. With your palm facing out, sweep the hand through a small arc. If you sign with your right hand, move from your own left to your right.
 
-The card shows what it looks like from the viewer’s side. Watch the full sign in the HandSpeak dictionary.
+The photo shows the C handshape. Watch the full movement in the HandSpeak dictionary.
 https://www.handspeak.com/word/390/
 
 #ASL #AmericanSignLanguage #Christmas
@@ -301,6 +301,6 @@ For Instagram and TikTok, point readers to the HandSpeak example in the profile 
 
 **Image alt text**
 
-A festive card titled Christmas shows an illustrated right hand forming a C. The palm faces outward and the fingers curve above the thumb, with a clear gap. A small arrow curves from right to left from the viewer’s perspective. Pine, red ribbon, and a portrait decorate the card.
+A person in a straw hat forms a C with the raised right hand beside their face. The palm faces forward, with a clear gap between the fingers and thumb. The other hand rests across the torso. Pine, snow, and red ribbon frame the word Christmas.
 
-The hand illustration follows the palm-out variant described by HandSpeak. The arrow shows the viewer’s perspective. [HandSpeak dictionary video](https://www.handspeak.com/word/390/) · [ASL University variants](https://www.lifeprint.com/asl101/pages-signs/c/christmas.htm)
+The photo illustrates the C handshape. The HandSpeak video shows the full motion for the palm-out variant. [HandSpeak dictionary video](https://www.handspeak.com/word/390/) · [ASL University variants](https://www.lifeprint.com/asl101/pages-signs/c/christmas.htm)
