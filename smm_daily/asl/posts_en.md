@@ -10,12 +10,13 @@
 | BROTHER and SISTER study card | [Scheduled Dec 12, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717563707546471694) | [Ready](#facebook--brother-and-sister) | — | — | — | — |
 | ASL study note | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
 | Sign in Motion · Full voiceover cut | [Ready](#tiktok--full-voiceover-cut) | — | — | — | — | — |
+| Christmas ASL study card | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | [Ready](#christmas-asl-study-card) | — | — |
 
 Ready means the draft is available for manual posting. Record the scheduled date or published link in the platform cell.
 
 ## Channels
 
-- Visual · TikTok
+- Visual · TikTok, Instagram, YouTube Posts
 - Text · LinkedIn, X, Medium, Substack
 - Text and visuals · Facebook
 
@@ -269,3 +270,37 @@ We’re building Curify to help people learn and create. If you teach or study A
 At [Curify](https://www.curify-ai.com/), we ship AI tools that help people learn and create. Our visual study cards give learners a way to review what they see in a lesson by a fluent ASL signer.
 
 For your next practice session, browse our [ASL resource guide](https://www.curify-ai.com/blog/asl-resources) for lessons, video dictionaries, and practice options. If you work with signed footage, our experimental [ASL Video Translator](https://www.curify-ai.com/tools/asl-video-translator) produces English subtitle drafts for fluent ASL review.
+
+## Christmas ASL study card
+
+Use the 4:5 portrait [Christmas study card](2026-12/christmas-asl.png).
+
+**Single-image formats**
+
+| Group | Platforms |
+| --- | --- |
+| Visual | Instagram feed, TikTok Photo Post |
+| Social | Facebook photo post, X image post, LinkedIn image post |
+| YouTube | Image post in the Posts tab, where enabled |
+| Editorial | Medium and Substack can use the card in a longer ASL learning post |
+
+**Caption**
+
+```text
+How do you sign CHRISTMAS in American Sign Language?
+
+In one ASL variant, curve the fingers and thumb of your dominant hand into a C, leaving a gap between them. With your palm facing out, sweep the hand through a small arc. If you sign with your right hand, move from your own left to your right.
+
+The card shows what it looks like from the viewer’s side. Watch the full sign in the HandSpeak dictionary.
+https://www.handspeak.com/word/390/
+
+#ASL #AmericanSignLanguage #Christmas
+```
+
+For Instagram and TikTok, point readers to the HandSpeak example in the profile link if you add it there.
+
+**Image alt text**
+
+A festive card titled Christmas shows an illustrated right hand forming a C. The palm faces outward and the fingers curve above the thumb, with a clear gap. A small arrow curves from right to left from the viewer’s perspective. Pine, red ribbon, and a portrait decorate the card.
+
+The hand illustration follows the palm-out variant described by HandSpeak. The arrow shows the viewer’s perspective. [HandSpeak dictionary video](https://www.handspeak.com/word/390/) · [ASL University variants](https://www.lifeprint.com/asl101/pages-signs/c/christmas.htm)
