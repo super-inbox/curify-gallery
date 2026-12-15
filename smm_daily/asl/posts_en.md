@@ -4,15 +4,15 @@
 
 | Post | Instagram | TikTok | Facebook | LinkedIn | X | Medium | Substack |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Sign in Motion](#sign-in-motion) | — | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | Ready | Ready | Ready | — | — |
+| [Sign in Motion](#sign-in-motion) | Published Dec 7 | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | Ready | Ready | Ready | — | — |
 | [Gemini 4 Neon benchmark](#gemini-4-neon-benchmark) | — | — | — | Ready | — | [Published Dec 10](https://medium.com/@qqwjq9916/a-better-asl-translation-score-hid-a-weakness-on-short-clips-67b788a98b57) | — |
-| [Five Parameters study card](#five-parameters-study-card) | Ready | [Scheduled Dec 11, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717517385829338399) | Ready | — | — | — | — |
-| [BROTHER and SISTER study card](#brother-and-sister-study-card) | Ready | [Scheduled Dec 12, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717563707546471694) | Ready | — | — | — | — |
+| [Five Parameters study card](#five-parameters-study-card) | Scheduled Dec 17, 22:30 Shanghai | [Scheduled Dec 11, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717517385829338399) | Ready | — | — | — | — |
+| [BROTHER and SISTER study card](#brother-and-sister-study-card) | Scheduled Dec 20, 22:30 Shanghai | [Scheduled Dec 12, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717563707546471694) | Ready | — | — | — | — |
 | [ASL study note](#asl-study-note) | — | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
-| [Sign in Motion · Full voiceover cut](#sign-in-motion) | — | Ready | — | — | — | — | — |
-| [Christmas ASL study card](#christmas-asl-study-card) | Ready | [Published Dec 13](https://www.tiktok.com/@curify.ai/video/7718748336387280159) | Ready | Ready | Ready | — | — |
+| [Sign in Motion · Full voiceover cut](#sign-in-motion) | Published Dec 12 | Ready | — | — | — | — | — |
+| [Christmas ASL study card](#christmas-asl-study-card) | Scheduled Dec 23, 22:30 Shanghai | [Published Dec 13](https://www.tiktok.com/@curify.ai/video/7718748336387280159) | Ready | Ready | Ready | — | — |
 
-Ready marks copy and media available for posting. Record confirmed schedules and live links in the matching channel cell.
+Ready marks copy and media available for posting. Record confirmed schedules and live links in the matching channel cell. Instagram schedules are managed under @curify_ai. [Meta Business Suite Planner](https://business.facebook.com/latest/content_calendar?business_id=1476578320743539&asset_id=951436691396202&calendar_type=MONTH)
 
 ## Channels
 
