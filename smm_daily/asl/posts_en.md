@@ -11,6 +11,8 @@
 | [ASL study note](#asl-study-note) | — | — | — | — | — | — | [Published Dec 10](https://qqwjq9916.substack.com/p/what-to-watch-when-two-asl-signs) |
 | [Sign in Motion · Full voiceover cut](#sign-in-motion) | Published Dec 12 | Ready | — | — | — | — | — |
 | [Christmas ASL study card](#christmas-asl-study-card) | Scheduled Dec 23, 22:30 Shanghai | [Published Dec 13](https://www.tiktok.com/@curify.ai/video/7718748336387280159) | Ready | Ready | Ready | — | — |
+| [Guess the ASL 01 · Video](#guess-the-asl-01) | Reel ready | Video ready | Reel ready | — | — | — | — |
+| [Guess the ASL 01 · Cards](#guess-the-asl-01) | Carousel ready | Photo ready | Album ready | Ready | Ready | — | — |
 
 Ready marks copy and media available for posting. Record confirmed schedules and live links in the matching channel cell. Instagram schedules are managed under @curify_ai. [Meta Business Suite Planner](https://business.facebook.com/latest/content_calendar?business_id=1476578320743539&asset_id=951436691396202&calendar_type=MONTH)
 
@@ -179,3 +181,80 @@ https://www.curify-ai.com/tools/asl-video-translator
 ~~~
 
 **Image alt text** A person in a straw hat holds a C handshape beside their face, palm forward. Pine, snow, and red ribbon frame the word Christmas.
+
+## Guess the ASL 01
+
+December 17, 2026 · Production ready. No publishing or scheduling actions taken. Keep the existing Instagram Five Parameters slot at 22:30 Shanghai. Stagger the quiz cards and Reel on each account. Check the live planner before posting.
+
+| Format | Media in upload order | Channels |
+|---|---|---|
+| Video | [26 s portrait MP4](../../asl/guess-asl-01.mp4) · 1080 × 1920 | TikTok, Instagram Reels, YouTube Shorts, Facebook Reels |
+| Cards | [1 · Question](2026-12/guess-asl-01/01-guess.png) · [2 · Answer](2026-12/guess-asl-01/02-reveal.png) · [3 · Tool](2026-12/guess-asl-01/03-try.png) · 1080 × 1350 | Instagram carousel, TikTok Photo, YouTube Posts, Facebook album |
+| Text | Short version for X, longer version for LinkedIn | Hold Medium and Substack for a longer piece |
+
+### Video · TikTok, Reels and Shorts
+
+**Title** · Can you guess what he’s describing in ASL? | Curify #01
+
+~~~text
+The ocean, the Moon or a desert? Pick one before the replay. Then watch the signer again with motion tracking and an English caption draft.
+
+Have an ASL video of your own? Try Curify’s ASL Video Translator.
+https://www.curify-ai.com/tools/asl-video-translator
+
+#ASL #AmericanSignLanguage #Curify
+~~~
+
+### Cards · Instagram, TikTok Photo and YouTube Posts
+
+~~~text
+Three moments from one ASL sentence. Can you guess the topic?
+
+A. The ocean
+B. The Moon
+C. A desert
+
+Make your pick, then see the next slide. The stills are clues. Watch the video for the full movement and facial expressions.
+
+Try Curify’s ASL Video Translator with your own clip.
+https://www.curify-ai.com/tools/asl-video-translator
+
+#ASL #GuessTheASL #SignLanguage
+~~~
+
+### Facebook and LinkedIn
+
+~~~text
+What can you tell from three still frames of someone signing? Try choosing between the ocean, the Moon and a desert.
+
+When you watch the full clip, notice how one hand holds a shape while the other moves. That’s a detail a still image can’t fully capture. On the replay, we’ve added tracking points to make the movement easier to follow alongside a draft English translation.
+
+If you caption ASL videos, try making a first draft with Curify and check the meaning against the original signing.
+https://www.curify-ai.com/tools/asl-video-translator
+~~~
+
+### X · Text
+
+~~~text
+What gets lost when we freeze an ASL video? A still can show handshape. You need motion, timing and facial expression to follow the sentence.
+
+Try Curify’s ASL Video Translator on your own clip.
+https://www.curify-ai.com/tools/asl-video-translator
+~~~
+
+### Credits and accessibility
+
+Append the following credit to every post containing the adapted images or video. Use the actual profile or channel link on surfaces without clickable caption links. Tag each destination with its platform, organic_social, asl_20261217 and the actual placement. Use bio for shared profile links.
+
+~~~text
+Adapted from FLEURS-ASL (Garrett Tanzer / Google). Curify added a quiz, captions, tracking overlays and graphics. CC BY-SA 4.0.
+https://aclanthology.org/2025.naacl-long.314/
+https://creativecommons.org/licenses/by-sa/4.0/
+~~~
+
+- Slide 1. Three numbered frames show a signer raising a hand beside his head, shaping a curve with both hands, then bringing his fingertips together. The choices are the ocean, the Moon and a desert.
+- Slide 2. B, the Moon. The English reference says the surface of the Moon is made of rocks and dust.
+- Slide 3. A replay frame shows hand landmarks and a Curify English caption draft. Try the ASL Video Translator.
+- Video. All information is visual. Original instrumental soundtrack, no speech. First pass at normal speed, then the tracked replay with the English answer, then the tool link.
+
+Source clip devtest_document_188_sentence_650_signer_2, QF523-0104, first 337 frames at 30 fps from the evaluation excerpt. Tracking replay from Curify’s Sign in Motion. The question concerns the topic of the excerpt. Frame numbers in the cards indicate order, not word boundaries. The answer follows the dataset reference. The replay shows a draft translation. The adapted video and all three cards are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
