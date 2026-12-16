@@ -13,7 +13,7 @@
 | [Christmas ASL study card](#christmas-asl-study-card) | Scheduled Dec 23, 22:30 Shanghai | [Published Dec 13](https://www.tiktok.com/@curify.ai/video/7718748336387280159) | Ready | Ready | Ready | — | — |
 | [Guess the ASL 01 · Video](#guess-the-asl-01) | Reel ready | Video ready | Reel ready | — | — | — | — |
 | [Guess the ASL 01 · Cards](#guess-the-asl-01) | Carousel ready | Photo ready | Album ready | Ready | Ready | — | — |
-| [Two ASL puzzles](#two-asl-puzzles) | Ready | Ready | Ready | — | — | — | — |
+| [Two ASL puzzles](#two-asl-puzzles) | [Published](https://www.instagram.com/curify_ai/p/DhAGIvbEsEM/) | [Under review](https://www.tiktok.com/@curify.ai/video/7719804957561474334) | Pending Facebook login | — | — | — | — |
 
 Ready marks copy and media available for posting. Record confirmed schedules and live links in the matching channel cell. Instagram schedules are managed under @curify_ai. [Meta Business Suite Planner](https://business.facebook.com/latest/content_calendar?business_id=1476578320743539&asset_id=951436691396202&calendar_type=MONTH)
 
@@ -262,7 +262,7 @@ Source clip devtest_document_188_sentence_650_signer_2, QF523-0104, first 337 fr
 
 ## Two ASL puzzles
 
-December 16, 2026 · Upload [the single sign](2026-12/quiz/01-love.png) first and [the fingerspelling puzzle](2026-12/quiz/02-cow.png) second. One paired image post per channel. YouTube Community post status recorded below.
+December 16, 2026 · Upload [the single sign](2026-12/quiz/01-love.png) first and [the fingerspelling puzzle](2026-12/quiz/02-cow.png) second. One paired image post per channel. [Published on YouTube Community](https://www.youtube.com/post/UgkxtJrS2Ptq6OsEpRWpemiGQ4e0Eo10kOez) · [Reusable templates and examples](2026-12/quiz/README.md). TikTok Studio showed Only me during review. Check visibility before reposting.
 
 ~~~text
 Two ASL puzzles. Can you get both?
