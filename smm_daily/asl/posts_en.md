@@ -13,6 +13,7 @@
 | [Christmas ASL study card](#christmas-asl-study-card) | Scheduled Dec 23, 22:30 Shanghai | [Published Dec 13](https://www.tiktok.com/@curify.ai/video/7718748336387280159) | Ready | Ready | Ready | — | — |
 | [Guess the ASL 01 · Video](#guess-the-asl-01) | Reel ready | Video ready | Reel ready | — | — | — | — |
 | [Guess the ASL 01 · Cards](#guess-the-asl-01) | Carousel ready | Photo ready | Album ready | Ready | Ready | — | — |
+| [Two ASL puzzles](#two-asl-puzzles) | Ready | Ready | Ready | — | — | — | — |
 
 Ready marks copy and media available for posting. Record confirmed schedules and live links in the matching channel cell. Instagram schedules are managed under @curify_ai. [Meta Business Suite Planner](https://business.facebook.com/latest/content_calendar?business_id=1476578320743539&asset_id=951436691396202&calendar_type=MONTH)
 
@@ -258,3 +259,32 @@ https://creativecommons.org/licenses/by-sa/4.0/
 - Video. All information is visual. Original instrumental soundtrack, no speech. First pass at normal speed, then the tracked replay with the English answer, then the tool link.
 
 Source clip devtest_document_188_sentence_650_signer_2, QF523-0104, first 337 frames at 30 fps from the evaluation excerpt. Tracking replay from Curify’s Sign in Motion. The question concerns the topic of the excerpt. Frame numbers in the cards indicate order, not word boundaries. The answer follows the dataset reference. The replay shows a draft translation. The adapted video and all three cards are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Two ASL puzzles
+
+December 16, 2026 · Upload [the single sign](2026-12/quiz/01-love.png) first and [the fingerspelling puzzle](2026-12/quiz/02-cow.png) second. One paired image post per channel. YouTube Community post status recorded below.
+
+~~~text
+Two ASL puzzles. Can you get both?
+
+1. What does the signer mean?
+A Happy · B Love · C Sorry
+
+2. Which word do the three handshapes spell?
+A Cat · B Dog · C Cow
+
+One is a sign. The other is fingerspelling. What are your two picks?
+
+Have an ASL video you want to understand? Try Curify’s ASL Video Translator.
+https://www.curify-ai.com/tools/asl-video-translator
+
+AI-illustrated practice cards. Check the movements with a fluent signer.
+
+#ASL #AmericanSignLanguage #Fingerspelling
+~~~
+
+Answer key for replies: 1B LOVE and 2C C-O-W. See [LOVE](https://www.lifeprint.com/asl101/pages-signs/l/love.htm) and [the manual alphabet](https://www.lifeprint.com/asl101/fingerspelling/abc.htm).
+
+Alt 1. A smiling signer in blue crosses both closed hands over her chest against a yellow background. Choices are Happy, Love and Sorry.
+
+Alt 2. Three illustrated hands in sequence form an open curve, a closed circle and three upright fingers. Choices are Cat, Dog and Cow.
