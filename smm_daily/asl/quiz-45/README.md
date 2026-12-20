@@ -2,7 +2,7 @@
 
 [Preview](index.html) · [A](A/README.md) · [B](B/README.md) · [C](C/README.md) · [Topics](topics.md)
 
-[9 grouped posts and captions](posts.md) · [Dispatch queue](posts.json). Publish Instagram and TikTok by group only. All illustrations pending ASL review. Token = review plus Facebook authorization blocked. No native scheduling yet. Check existing links and cross-posts before release. Add Beijing time and permalink after confirmation. Use node build.cjs with ImageMagick to regenerate artwork from art and topics.md. Preserve queue status when editing captions.
+[9 grouped posts and captions](posts.md) · [Dispatch queue](posts.json). Publish Instagram and TikTok by group only. All illustrations pending ASL review. Token = review plus Facebook authorization blocked. Instagram and TikTok groups scheduled Dec 21–29. Do not resubmit. Check existing links and cross-posts before release. Add Beijing time and permalink after confirmation. Use node build.cjs with ImageMagick to regenerate artwork from art and topics.md. Preserve queue status when editing captions.
 
 |Order|Card|Instagram @curify_ai|TikTok @curify.ai|Facebook Curify|
 |---|---|---|---|---|

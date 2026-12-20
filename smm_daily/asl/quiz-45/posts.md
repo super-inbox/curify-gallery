@@ -1,6 +1,6 @@
 # ASL · Instagram carousels and TikTok photo posts
 
-Proposed slots in Beijing time. Check ASL artwork before submitting. A timestamp here is a target, not a platform receipt.
+Native schedules verified Dec 20 in Meta Planner and TikTok Studio. Beijing time. ASL artwork review pending.
 
 ## P01 · A walk on the wild side
 
@@ -20,7 +20,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-21 23:00
+### tiktok · 2026-12-21 23:00 · 7721208391481314590
 
 Four animals. One surprise. Which slide gave it away?
 
@@ -52,7 +52,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-22 23:00
+### tiktok · 2026-12-22 23:00 · 7721208994856963358
 
 Pack a coat or grab your sunglasses? Read these five clues.
 
@@ -70,7 +70,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=tiktok&utm_mediu
 
 [C01](C/C01.jpg) → [C04](C/C04.jpg) → [C07](C/C07.jpg) → [C08](C/C08.jpg) → [A10](A/A10.jpg)
 
-### instagram · 2026-12-23 22:30
+### instagram · 2026-12-23 21:30
 
 Watch where the thumb lands. Then watch what changes when you move up a generation.
 
@@ -84,7 +84,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-23 23:00
+### tiktok · 2026-12-23 23:00 · 7721209163824499999
 
 Mom or Dad? Try the grandparent round next.
 
@@ -116,7 +116,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-24 23:00
+### tiktok · 2026-12-24 23:00 · 7721209380254813471
 
 What’s in your cup? Three drinks, then two rematches.
 
@@ -148,7 +148,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-25 23:00
+### tiktok · 2026-12-25 23:00 · 7721209687781264670
 
 Same word twice? Look again at slides 1 and 2.
 
@@ -180,7 +180,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-26 23:00
+### tiktok · 2026-12-26 23:00 · 7721209825824181535
 
 Three directions and two rides. Can you get all five?
 
@@ -212,7 +212,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-27 23:00
+### tiktok · 2026-12-27 23:00 · 7721209938411834655
 
 Three colors, then two close calls. Watch the face.
 
@@ -244,7 +244,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-28 23:00
+### tiktok · 2026-12-28 23:00 · 7721210133614693662
 
 Opposites first. Then count the movements.
 
@@ -276,7 +276,7 @@ https://www.curify-ai.com/tools/asl-video-translator?utm_source=instagram&utm_me
 
 #ASL #LearnASL #ASLQuiz
 
-### tiktok · 2026-12-29 23:00
+### tiktok · 2026-12-29 23:00 · 7721210291840650527
 
 A phone call, a little gratitude and a very late drink. Read the story in five cards.
 
