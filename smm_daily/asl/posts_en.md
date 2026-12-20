@@ -4,6 +4,7 @@
 
 | Post | Instagram | TikTok | Facebook | LinkedIn | X | Medium | Substack |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ASL quiz · 45 photos](quiz-45/README.md) | 45 pending review | 45 pending review | 45 pending review + token renewal | — | — | — | — |
 | [Sign in Motion](#sign-in-motion) | Published Dec 7 | [Published Dec 10](https://www.tiktok.com/@curify.ai/video/7717494308806397215) | Ready | Ready | Ready | — | — |
 | [Gemini 4 Neon benchmark](#gemini-4-neon-benchmark) | — | — | — | Ready | — | [Published Dec 10](https://medium.com/@qqwjq9916/a-better-asl-translation-score-hid-a-weakness-on-short-clips-67b788a98b57) | — |
 | [Five Parameters study card](#five-parameters-study-card) | Scheduled Dec 17, 22:30 Shanghai | [Scheduled Dec 11, 22:30 Shanghai](https://www.tiktok.com/@curify.ai/video/7717517385829338399) | Ready | — | — | — | — |
