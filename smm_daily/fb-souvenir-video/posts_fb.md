@@ -1082,5 +1082,6 @@ We provide motion capture and create instructional animation.
 
 | Platform | Account | Status |
 |---|---|---|
-| Instagram | @curify_ai | Reel prepared. Share blocked pending destination confirmation. |
-| Facebook | — | Not submitted. |
+| Instagram | @curify_ai | [Published Reel](https://www.instagram.com/curify_ai/reel/DhWnyFLJKcL/) · confirmed 2026-12-25 09:42 Beijing. AI label enabled. |
+| Facebook | — | Excluded by request. |
+| YouTube Shorts | Curify | Not uploaded. Google OAuth returned invalid_grant before channel verification. |
