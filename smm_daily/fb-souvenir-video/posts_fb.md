@@ -1084,4 +1084,4 @@ We provide motion capture and create instructional animation.
 |---|---|---|
 | Instagram | @curify_ai | [Published Reel](https://www.instagram.com/curify_ai/reel/DhWnyFLJKcL/) · confirmed 2026-12-25 09:42 Beijing. AI label enabled. |
 | Facebook | — | Excluded by request. |
-| YouTube Shorts | Curify | Not uploaded. Google OAuth returned invalid_grant before channel verification. |
+| YouTube Shorts | TonyStark_AI (@qqwjq1981) | [Published Short](https://youtube.com/shorts/6Yr_sGskPhM) · 2026-12-25. Public. AI use disclosed. Studio confirmed publication. |
