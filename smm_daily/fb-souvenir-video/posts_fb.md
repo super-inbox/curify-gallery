@@ -1074,3 +1074,13 @@ We provide motion capture and create instructional animation.
 ### T2 · Tennis Serve Return · Through Level 3
 
 [Local review video](../../drama_animation/2026-12-02-tennis-tutorial/tennis-serve-original-through-level-3.mp4) · 16.3s · 1080 × 1920. Excerpt from the opening through the completed Level 3 return, with the original audio and playback speed. [AceCue source Short](https://www.youtube.com/shorts/d5ju0mkFUNs).
+
+
+## 2026-12-25 · Christmas Eve, Just for Max
+
+[MP4](2026-12-24-max-christmas-eve/Max-Christmas-Eve-Santa-Beard.mp4) · [Copy / 文案](2026-12-24-max-christmas-eve/中英文介绍.md)
+
+| Platform | Account | Status |
+|---|---|---|
+| Instagram | @curify_ai | Reel prepared. Share blocked pending destination confirmation. |
+| Facebook | — | Not submitted. |

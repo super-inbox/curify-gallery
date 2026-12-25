@@ -1169,3 +1169,13 @@ Excerpted and mixed.
 ### T2 · 180 km/h 接发挑战 · 至 Level 3
 
 [本地审看视频](../../drama_animation/2026-12-02-tennis-tutorial/tennis-serve-original-through-level-3.mp4) · 16.3 秒 · 1080 × 1920。从片头剪到 Level 3 接发结果，保留原声和原速。[AceCue 原片](https://www.youtube.com/shorts/d5ju0mkFUNs)。
+
+
+## 2026-12-25 · 平安夜，给 Max
+
+[MP4](2026-12-24-max-christmas-eve/Max-Christmas-Eve-Santa-Beard.mp4) · [Copy / 文案](2026-12-24-max-christmas-eve/中英文介绍.md)
+
+| 平台 | 账号 | 发布状态（北京时间） |
+|---|---|---|
+| 快手 | curify-ai | 已发布 · 2026-12-25 09:27，后台作品条目已核对 |
+| 小红书 | Curify AI设计 电商模特 | 账号已确认，编辑页已填写，尚未提交 |
