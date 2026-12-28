@@ -10,6 +10,7 @@ S09 added 2026-11-02. Draft only; not scheduled or published. This file records 
 | S17 | Experienced DS / career transitions | What does a data scientist actually want to leave? | [Draft](#s17) | Draft / unscheduled | — |
 | S18 | Early-career practitioners / engineering leads | Designing how juniors learn when AI handles routine tasks | [Draft](#s18) | Draft / unscheduled | — |
 | S19 | AI learners / agent builders | Understanding the Six Layers of an AI Agent, Step by Step | [Article and image](#s19) | Draft / unscheduled | — |
+| S20 | AI founders and agent builders | There Is a Fine Line Between Computer Use and MCP | [Copy](#s20) | Ready for Jay to post manually | — |
 
 ## S09
 
@@ -115,3 +116,19 @@ Explore our visual creation and design workflow work:
 https://curify-ai.com/
 
 #AIAgents #AIEngineering #AgentArchitecture
+
+## S20
+
+There is a fine line between computer use and MCP.
+
+OpenAI’s recent Skydive launch shows how fast an agent can now work on screen, even editing a video as you talk it through a change.
+
+We’ve been relying on computer-use agents for increasingly complex work, from repetitive tasks like filling out forms to cognitive tasks like evaluating a website’s design quality.
+
+Computer use is becoming an extension of our hands, eyes, ears, and even our brains.
+
+As agents take on more cognitive work, an increasingly interesting question is how we teach them to exercise good judgment.
+
+At Curify, we use frontier models throughout our R&D, from helping annotate examples to drafting the criteria we use to judge an output. We also produce training and evaluation datasets for AI teams, including expert tasks, multimodal data, and real-world agent trajectories.
+
+Explore Curify’s Enterprise Data Production capabilities → https://www.curify-ai.com/enterprise/data-production

@@ -5,6 +5,7 @@
 - [小红书：Publication Sequence＋文案](posts_rednote.md)
 - [Facebook：Publication Sequence＋文案](posts_fb.md)
 - [LinkedIn：Publication Sequence＋文案](posts_linkedin.md)
+- [Medium / DEV：Publication Sequence＋英文长文](posts_medium_dev.md)
 
 各平台表格独立回填状态，不再维护单独的 Publication Sequence 文件。原文完整保留在 [Founder Vision 历史稿](post_founder_vision_archive.md)，视频和制作脚本随目录一起保留。
 
