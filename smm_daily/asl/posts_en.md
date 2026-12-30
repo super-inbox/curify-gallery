@@ -15,12 +15,20 @@
 | [Guess the ASL 01 · Video](#guess-the-asl-01) | Reel ready | Video ready | Reel ready | — | — | — | — |
 | [Guess the ASL 01 · Cards](#guess-the-asl-01) | Carousel ready | Photo ready | Album ready | Ready | Ready | — | — |
 | [Two ASL puzzles](#two-asl-puzzles) | [Published](https://www.instagram.com/curify_ai/p/DhAGIvbEsEM/) | [Under review](https://www.tiktok.com/@curify.ai/video/7719804957561474334) | Pending Facebook login | — | — | — | — |
+| [PIP Motion Test](#pip-motion-test) | [Live](https://www.instagram.com/curify_ai/reel/DhkE52ZpKIP/) | [Live](https://www.tiktok.com/@curify.ai/video/7724990137100160286) | — | — | — | — | — |
+| [EP01 · Happy New Year](#launch-week) | [Scheduled Dec 31](https://www.instagram.com/scheduled_content/) | [Scheduled Dec 31](https://www.tiktok.com/@curify.ai/video/7724994204346240287) | — | — | — | — | — |
+| [EP02 · Cat eyes](#launch-week) | [Scheduled Jan 1](https://www.instagram.com/scheduled_content/) | [Scheduled Jan 1](https://www.tiktok.com/@curify.ai/video/7724994860624727326) | — | — | — | — | — |
+| [EP03 · Alphabet challenge](#launch-week) | [Scheduled Jan 2](https://www.instagram.com/scheduled_content/) | [Scheduled Jan 2](https://www.tiktok.com/@curify.ai/video/7724995547479706894) | — | — | — | — | — |
+| [EP04 · Lost keys](#launch-week) | [Scheduled Jan 3](https://www.instagram.com/scheduled_content/) | [Scheduled Jan 3](https://www.tiktok.com/@curify.ai/video/7724995981766429982) | — | — | — | — | — |
+| [EP05 · Eclipse](#launch-week) | [Scheduled Jan 4](https://www.instagram.com/scheduled_content/) | [Scheduled Jan 4](https://www.tiktok.com/@curify.ai/video/7724997393225108767) | — | — | — | — | — |
 
 Ready marks copy and media available for posting. Record confirmed schedules and live links in the matching channel cell. Instagram schedules are managed under @curify_ai. [Meta Business Suite Planner](https://business.facebook.com/latest/content_calendar?business_id=1476578320743539&asset_id=951436691396202&calendar_type=MONTH)
 
+See the [launch week schedule](#launch-week) for YouTube Shorts, TikTok and Instagram Reels.
+
 ## Channels
 
-- Visual · Instagram, TikTok, YouTube Posts
+- Visual · Instagram, TikTok, YouTube Posts and Shorts
 - Text · LinkedIn, X, Medium, Substack
 - Text and visuals · Facebook
 
@@ -190,7 +198,7 @@ December 17, 2026 · Production ready. No publishing or scheduling actions taken
 
 | Format | Media in upload order | Channels |
 |---|---|---|
-| Video | [26 s portrait MP4](../../asl/guess-asl-01.mp4) · 1080 × 1920 | TikTok, Instagram Reels, YouTube Shorts, Facebook Reels |
+| Video | 26 s portrait MP4 · `asl/guess-asl-01.mp4` · 1080 × 1920 | TikTok, Instagram Reels, YouTube Shorts, Facebook Reels |
 | Cards | [1 · Question](2026-12/guess-asl-01/01-guess.png) · [2 · Answer](2026-12/guess-asl-01/02-reveal.png) · [3 · Tool](2026-12/guess-asl-01/03-try.png) · 1080 × 1350 | Instagram carousel, TikTok Photo, YouTube Posts, Facebook album |
 | Text | Short version for X, longer version for LinkedIn | Hold Medium and Substack for a longer piece |
 
@@ -289,3 +297,59 @@ Answer key for replies: 1B LOVE and 2C C-O-W. See [LOVE](https://www.lifeprint.c
 Alt 1. A smiling signer in blue crosses both closed hands over her chest against a yellow background. Choices are Happy, Love and Sorry.
 
 Alt 2. Three illustrated hands in sequence form an open curve, a closed circle and three upright fingers. Choices are Cat, Dog and Cow.
+
+## Launch week
+
+Dec 30, 2026 – Jan 4, 2027 · English · US Eastern time. PIP is live. All 15 remaining posts were scheduled and verified on Dec 30. Review feedback daily.
+
+| Date ET | Video | TikTok | YouTube Shorts | Instagram Reels | Beijing date |
+|---|---|---|---|---|---|
+| Wed Dec 30 | [Bonus · PIP Motion Test](#pip-motion-test) · 15.43 s | [Live](https://www.tiktok.com/@curify.ai/video/7724990137100160286) | [Live](https://youtube.com/shorts/gRVsfwhUWc4) | [Live](https://www.instagram.com/curify_ai/reel/DhkE52ZpKIP/) | Dec 30 · IG 15:06, TikTok 15:07, Shorts time unconfirmed |
+| Thu Dec 31 | EP01 · Happy New Year · `asl/EP01-PIP.mp4` · 13.07 s | [Scheduled 18:00](https://www.tiktok.com/@curify.ai/video/7724994204346240287) | [Scheduled 18:00](https://youtube.com/shorts/O-XribdTIK4) | [Scheduled 18:00](https://www.instagram.com/scheduled_content/) | Jan 1, 07:00 |
+| Fri Jan 1 | EP02 · Cat eyes · `asl/EP02-MISO.mp4` · 25.17 s | [Scheduled 18:00](https://www.tiktok.com/@curify.ai/video/7724994860624727326) | [Scheduled 18:00](https://youtube.com/shorts/BA-zSPXUCBI) | [Scheduled 18:00](https://www.instagram.com/scheduled_content/) | Jan 2, 07:00 |
+| Sat Jan 2 | EP03 · Alphabet challenge · `asl/EP03-ZEE.mp4` · 14.77 s | [Scheduled 12:00](https://www.tiktok.com/@curify.ai/video/7724995547479706894) | [Scheduled 12:00](https://youtube.com/shorts/_ssiofwgHMM) | [Scheduled 12:00](https://www.instagram.com/scheduled_content/) | Jan 3, 01:00 |
+| Sun Jan 3 | EP04 · Lost keys · `asl/EP04-PIP.mp4` · 13.60 s | [Scheduled 18:00](https://www.tiktok.com/@curify.ai/video/7724995981766429982) | [Scheduled 18:00](https://youtube.com/shorts/UPd3_Bymxdc) | [Scheduled 18:00](https://www.instagram.com/scheduled_content/) | Jan 4, 07:00 |
+| Mon Jan 4 | EP05 · Eclipse · `asl/EP05-BEAT.mp4` · 31.17 s | [Scheduled 18:00](https://www.tiktok.com/@curify.ai/video/7724997393225108767) | [Scheduled 18:00](https://youtube.com/shorts/nkigj6re8FY) | [Scheduled 18:00](https://www.instagram.com/scheduled_content/) | Jan 5, 07:00 |
+
+**EP03 · V12.1** · Updated F handshape and timed A–Z sequence with the supplied track. All six use the new spoken CTA. EP05 has a narrator change around 13.7 s.
+
+### English copy
+
+Shorts use the title and the Instagram caption as the description. Each episode includes the tool invitation with platform and episode UTM tags, the corresponding motion reference and the three hashtags below. The bonus has its own credits and caption.
+
+| Video | TikTok | YouTube Shorts title | Instagram Reels |
+|---|---|---|---|
+| EP01 | Can you catch all three signs at full speed? Happy New Year from PIP! 🎉 | Happy New Year in ASL · Slow, Then Full Speed | Watch PIP sign it slowly, then try it at full speed. Who would you send this New Year wish to? |
+| EP02 | Why do two cats’ eyes glow different colors? MISO has a clue. 🐈 | Why Do Cats’ Eyes Glow? A Short ASL Story | Ever caught a flash of green in a cat’s eyes at night? Watch MISO explain where that light comes from. |
+| EP03 | How far can you follow ZEE before you need a replay? | Can You Follow ZEE’s ASL Alphabet Challenge? | Watch for the moving J and Z. Which letter made you hit replay? |
+| EP04 | PIP looked all day. Who finally found the keys? 🔑 | Where Are My Keys? A Tiny Story in ASL | Try watching the hands first. Can you tell who found PIP’s keys before the last line? |
+| EP05 | What could make the sky go dark in the middle of the day? | Who Stole the Sun? A Solar Eclipse in ASL | Follow BEAT’s hands as the Moon moves between Earth and the Sun. Have you ever seen an eclipse? |
+
+Learning ASL? Try ASL Video Translator at Curify!
+https://www.curify-ai.com/tools/asl-video-translator
+
+#ASL #LearnASL #Curify
+
+Motion references · [EP01 ASL Meredith](https://www.youtube.com/watch?v=fRoKKtllDGs&t=119s) · [EP02 Atomic Hands](https://www.youtube.com/watch?v=IG_adJHBUjg&t=153s) · [EP03 Sign of Da’ Times](https://www.tiktok.com/@signofdatimes/video/6765928547744828678) · [EP04 ASL Rochelle](https://www.youtube.com/watch?v=Na22jxXy9Ss&t=138s) · [EP05 Atomic Hands](https://www.youtube.com/watch?v=--ZEgH7l8Xw&t=66s)
+
+### Review after the run
+
+Record the live URL and actual time for each post. At 24 h and 72 h, compare completion, retention at the start of the CTA, shares and saves per 1,000 views within each channel. Log signing corrections separately. For tool visits use utm_source=tiktok, youtube or instagram, utm_medium=organic_social, utm_campaign=asl_motion_w1 and utm_content=ep01 through ep05 or pip_bonus wherever the link can be tracked. Count first ASL uploads and purchases, leaving unavailable attribution blank. Compare the split-screen bonus with character-only episodes before choosing the next format.
+
+
+## PIP Motion Test
+
+Vertical video · `asl/PIP-motion-test-CTA.mp4` · 15.43 s · Instagram Reels, TikTok and YouTube Shorts. Published Dec 30 on @curify_ai (Instagram), @curify.ai (TikTok) and @qqwjq1981 (YouTube, TonyStark_AI). Platform-specific UTM links used. Instagram Facebook cross-post disabled for this reel.
+
+~~~
+Can you spot the difference? Watch PIP’s fingers, then watch the signer below. Where do you see the two move differently?
+
+Learning ASL? Try ASL Video Translator at Curify!
+https://www.curify-ai.com/tools/asl-video-translator
+
+Adapted from FLEURS-ASL (Garrett Tanzer / Google) with character animation, narration, captions, music and a closing card. Shared under CC BY-SA 4.0.
+https://aclanthology.org/2025.naacl-long.314/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+#ASL #AmericanSignLanguage #MotionCapture
+~~~
